@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T06:49:17.149Z",
- "total": 121,
+ "updatedAt": "2026-11-29T07:49:17.222Z",
+ "total": 122,
  "players": [
   {
    "rank": 1,
@@ -8,7 +8,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 131449,
-   "ryo": 11940265,
+   "ryo": 11940275,
    "clan": "The Tank Crew",
    "wins": 168,
    "losses": 0,
@@ -19,36 +19,36 @@
    "username": "sharkonxyz_",
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 26,
-   "xp": 8320,
-   "ryo": 732071,
+   "xp": 8493,
+   "ryo": 657692,
    "clan": "Shark Enforcers Alpha",
-   "wins": 101,
+   "wins": 102,
    "losses": 11,
-   "rating": 1397
+   "rating": 1398
   },
   {
    "rank": 3,
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 2876,
-   "ryo": 313049,
+   "xp": 3067,
+   "ryo": 313808,
    "clan": "Exiled Heavy Knight",
-   "wins": 158,
+   "wins": 159,
    "losses": 6,
-   "rating": 1458
+   "rating": 1459
   },
   {
    "rank": 4,
    "username": "trfx__",
    "avatar": "https://cdn.discordapp.com/avatars/1481032198932008980/b196dd48426088f7001f2c8a65898a8b.png?size=128",
-   "level": 21,
-   "xp": 3611,
-   "ryo": 119827,
+   "level": 22,
+   "xp": 113,
+   "ryo": 130742,
    "clan": "Heaven Kingdom Domination",
-   "wins": 42,
+   "wins": 43,
    "losses": 9,
-   "rating": 1247
+   "rating": 1250
   },
   {
    "rank": 5,
@@ -328,6 +328,18 @@
   },
   {
    "rank": 28,
+   "username": "geekatie",
+   "avatar": "https://cdn.discordapp.com/avatars/1458602490068078655/c4b91475bb816fb11e146ae5fe6fa12e.png?size=128",
+   "level": 1,
+   "xp": 64,
+   "ryo": 3043,
+   "clan": null,
+   "wins": 0,
+   "losses": 7,
+   "rating": 935
+  },
+  {
+   "rank": 29,
    "username": "angel050105",
    "avatar": "https://cdn.discordapp.com/avatars/1534017263131164694/5e37a847f91c547ecf334893d710ac7d.png?size=128",
    "level": 1,
@@ -339,7 +351,7 @@
    "rating": 951
   },
   {
-   "rank": 29,
+   "rank": 30,
    "username": "tlu2",
    "avatar": "https://cdn.discordapp.com/avatars/398833395062538250/694d46d5d402578aff7c6d780a245ace.png?size=128",
    "level": 1,
@@ -349,18 +361,6 @@
    "wins": 0,
    "losses": 9,
    "rating": 947
-  },
-  {
-   "rank": 30,
-   "username": "geekatie",
-   "avatar": "https://cdn.discordapp.com/avatars/1458602490068078655/c4b91475bb816fb11e146ae5fe6fa12e.png?size=128",
-   "level": 1,
-   "xp": 58,
-   "ryo": 3027,
-   "clan": null,
-   "wins": 0,
-   "losses": 6,
-   "rating": 937
   },
   {
    "rank": 31,
@@ -424,6 +424,18 @@
   },
   {
    "rank": 36,
+   "username": "cynthialfa_17640",
+   "avatar": "https://cdn.discordapp.com/avatars/1533175781386223678/63a8205628cba5c3c8a9913e352f727c.png?size=128",
+   "level": 1,
+   "xp": 44,
+   "ryo": 134,
+   "clan": null,
+   "wins": 0,
+   "losses": 7,
+   "rating": 945
+  },
+  {
+   "rank": 37,
    "username": "alicel2",
    "avatar": "https://cdn.discordapp.com/avatars/765825532805382144/a328850a6b1040b42fccf5d75e0ce32d.png?size=128",
    "level": 1,
@@ -435,7 +447,7 @@
    "rating": 948
   },
   {
-   "rank": 37,
+   "rank": 38,
    "username": "anastasiawembert",
    "avatar": "https://cdn.discordapp.com/avatars/1538481120277172254/264940b0d510d3964616035b41b4dbd9.png?size=128",
    "level": 1,
@@ -447,7 +459,7 @@
    "rating": 978
   },
   {
-   "rank": 38,
+   "rank": 39,
    "username": "tobi_1324",
    "avatar": "https://cdn.discordapp.com/avatars/984425816903540768/180261c7d25cbbecef5aa644e3d27f58.png?size=128",
    "level": 1,
@@ -459,7 +471,7 @@
    "rating": 974
   },
   {
-   "rank": 39,
+   "rank": 40,
    "username": "nothing0434",
    "avatar": "https://cdn.discordapp.com/avatars/956826995340222536/bfc7bb2dab7f5f357ec2641f440850f1.png?size=128",
    "level": 1,
@@ -471,7 +483,7 @@
    "rating": 965
   },
   {
-   "rank": 40,
+   "rank": 41,
    "username": "l1.ldn",
    "avatar": "https://cdn.discordapp.com/avatars/610083884746670089/eaf5dc797d63697a80f75f0c79840485.png?size=128",
    "level": 1,
@@ -481,18 +493,6 @@
    "wins": 0,
    "losses": 6,
    "rating": 946
-  },
-  {
-   "rank": 41,
-   "username": "cynthialfa_17640",
-   "avatar": "https://cdn.discordapp.com/avatars/1533175781386223678/63a8205628cba5c3c8a9913e352f727c.png?size=128",
-   "level": 1,
-   "xp": 38,
-   "ryo": 118,
-   "clan": null,
-   "wins": 0,
-   "losses": 6,
-   "rating": 948
   },
   {
    "rank": 42,
@@ -592,11 +592,11 @@
   },
   {
    "rank": 50,
-   "username": "kaminari099",
-   "avatar": "https://cdn.discordapp.com/avatars/1460734940684484832/11b06024338e89227bbc88f2637d1b2c.png?size=128",
+   "username": "fallen.deity",
+   "avatar": "https://cdn.discordapp.com/avatars/1294016338620186807/e664447b55afe51176396f663cfc5308.png?size=128",
    "level": 1,
    "xp": 31,
-   "ryo": 151,
+   "ryo": 1761,
    "clan": null,
    "wins": 0,
    "losses": 5,
@@ -610,7 +610,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 131449,
-   "ryo": 11940265,
+   "ryo": 11940275,
    "clan": "The Tank Crew",
    "wins": 168,
    "losses": 0,
@@ -621,36 +621,36 @@
    "username": "sharkonxyz_",
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 26,
-   "xp": 8320,
-   "ryo": 732071,
+   "xp": 8493,
+   "ryo": 657692,
    "clan": "Shark Enforcers Alpha",
-   "wins": 101,
+   "wins": 102,
    "losses": 11,
-   "rating": 1397
+   "rating": 1398
   },
   {
    "rank": 3,
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 2876,
-   "ryo": 313049,
+   "xp": 3067,
+   "ryo": 313808,
    "clan": "Exiled Heavy Knight",
-   "wins": 158,
+   "wins": 159,
    "losses": 6,
-   "rating": 1458
+   "rating": 1459
   },
   {
    "rank": 4,
    "username": "trfx__",
    "avatar": "https://cdn.discordapp.com/avatars/1481032198932008980/b196dd48426088f7001f2c8a65898a8b.png?size=128",
-   "level": 21,
-   "xp": 3611,
-   "ryo": 119827,
+   "level": 22,
+   "xp": 113,
+   "ryo": 130742,
    "clan": "Heaven Kingdom Domination",
-   "wins": 42,
+   "wins": 43,
    "losses": 9,
-   "rating": 1247
+   "rating": 1250
   },
   {
    "rank": 5,
@@ -777,12 +777,12 @@
    "username": "geekatie",
    "avatar": "https://cdn.discordapp.com/avatars/1458602490068078655/c4b91475bb816fb11e146ae5fe6fa12e.png?size=128",
    "level": 1,
-   "xp": 58,
-   "ryo": 3027,
+   "xp": 64,
+   "ryo": 3043,
    "clan": null,
    "wins": 0,
-   "losses": 6,
-   "rating": 937
+   "losses": 7,
+   "rating": 935
   },
   {
    "rank": 16,
@@ -825,12 +825,12 @@
    "username": "fallen.deity",
    "avatar": "https://cdn.discordapp.com/avatars/1294016338620186807/e664447b55afe51176396f663cfc5308.png?size=128",
    "level": 1,
-   "xp": 25,
-   "ryo": 1745,
+   "xp": 31,
+   "ryo": 1761,
    "clan": null,
    "wins": 0,
-   "losses": 4,
-   "rating": 977
+   "losses": 5,
+   "rating": 970
   },
   {
    "rank": 20,
@@ -1170,6 +1170,18 @@
   },
   {
    "rank": 48,
+   "username": "cynthialfa_17640",
+   "avatar": "https://cdn.discordapp.com/avatars/1533175781386223678/63a8205628cba5c3c8a9913e352f727c.png?size=128",
+   "level": 1,
+   "xp": 44,
+   "ryo": 134,
+   "clan": null,
+   "wins": 0,
+   "losses": 7,
+   "rating": 945
+  },
+  {
+   "rank": 49,
    "username": "chickendacoopest",
    "avatar": "https://cdn.discordapp.com/avatars/1558635031126085790/c95bcc4a2f000c5f7f4356fcf062dc1a.png?size=128",
    "level": 1,
@@ -1181,7 +1193,7 @@
    "rating": 995
   },
   {
-   "rank": 49,
+   "rank": 50,
    "username": "alicel2",
    "avatar": "https://cdn.discordapp.com/avatars/765825532805382144/a328850a6b1040b42fccf5d75e0ce32d.png?size=128",
    "level": 1,
@@ -1191,18 +1203,6 @@
    "wins": 0,
    "losses": 7,
    "rating": 948
-  },
-  {
-   "rank": 50,
-   "username": "raddison",
-   "avatar": "https://cdn.discordapp.com/avatars/326509750823026688/69c47a930b609f3c5dab14622b46ab4f.png?size=128",
-   "level": 1,
-   "xp": 46,
-   "ryo": 119,
-   "clan": null,
-   "wins": 0,
-   "losses": 7,
-   "rating": 957
   }
  ],
  "pvp": [
@@ -1212,7 +1212,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 131449,
-   "ryo": 11940265,
+   "ryo": 11940275,
    "clan": "The Tank Crew",
    "wins": 168,
    "losses": 0,
@@ -1223,36 +1223,36 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 2876,
-   "ryo": 313049,
+   "xp": 3067,
+   "ryo": 313808,
    "clan": "Exiled Heavy Knight",
-   "wins": 158,
+   "wins": 159,
    "losses": 6,
-   "rating": 1458
+   "rating": 1459
   },
   {
    "rank": 3,
    "username": "sharkonxyz_",
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 26,
-   "xp": 8320,
-   "ryo": 732071,
+   "xp": 8493,
+   "ryo": 657692,
    "clan": "Shark Enforcers Alpha",
-   "wins": 101,
+   "wins": 102,
    "losses": 11,
-   "rating": 1397
+   "rating": 1398
   },
   {
    "rank": 4,
    "username": "trfx__",
    "avatar": "https://cdn.discordapp.com/avatars/1481032198932008980/b196dd48426088f7001f2c8a65898a8b.png?size=128",
-   "level": 21,
-   "xp": 3611,
-   "ryo": 119827,
+   "level": 22,
+   "xp": 113,
+   "ryo": 130742,
    "clan": "Heaven Kingdom Domination",
-   "wins": 42,
+   "wins": 43,
    "losses": 9,
-   "rating": 1247
+   "rating": 1250
   },
   {
    "rank": 5,
