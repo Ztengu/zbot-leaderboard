@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-29T03:49:17.174Z",
- "total": 120,
+ "updatedAt": "2026-11-29T06:49:17.149Z",
+ "total": 121,
  "players": [
   {
    "rank": 1,
@@ -19,36 +19,36 @@
    "username": "sharkonxyz_",
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 26,
-   "xp": 8180,
-   "ryo": 729575,
+   "xp": 8320,
+   "ryo": 732071,
    "clan": "Shark Enforcers Alpha",
-   "wins": 100,
+   "wins": 101,
    "losses": 11,
-   "rating": 1391
+   "rating": 1397
   },
   {
    "rank": 3,
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 2747,
-   "ryo": 309453,
+   "xp": 2876,
+   "ryo": 313049,
    "clan": "Exiled Heavy Knight",
-   "wins": 157,
+   "wins": 158,
    "losses": 6,
-   "rating": 1457
+   "rating": 1458
   },
   {
    "rank": 4,
    "username": "trfx__",
    "avatar": "https://cdn.discordapp.com/avatars/1481032198932008980/b196dd48426088f7001f2c8a65898a8b.png?size=128",
    "level": 21,
-   "xp": 3605,
-   "ryo": 119811,
+   "xp": 3611,
+   "ryo": 119827,
    "clan": "Heaven Kingdom Domination",
    "wins": 42,
-   "losses": 8,
-   "rating": 1253
+   "losses": 9,
+   "rating": 1247
   },
   {
    "rank": 5,
@@ -68,7 +68,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1543478459958042715/278ec8c8a9baa3e8e3bfbb9f313a5622.png?size=128",
    "level": 7,
    "xp": 27,
-   "ryo": 30957,
+   "ryo": 30967,
    "clan": "Exiled Heavy Knight",
    "wins": 4,
    "losses": 4,
@@ -76,6 +76,18 @@
   },
   {
    "rank": 7,
+   "username": "yamatonin",
+   "avatar": "https://cdn.discordapp.com/avatars/1361328743599312916/7fdf3e123e0a536750ced7882a0d2f0b.png?size=128",
+   "level": 6,
+   "xp": 210,
+   "ryo": 53705,
+   "clan": "The Tank Crew",
+   "wins": 1,
+   "losses": 12,
+   "rating": 941
+  },
+  {
+   "rank": 8,
    "username": "jaredpr724",
    "avatar": "https://cdn.discordapp.com/avatars/664702392951898112/4d6f6ad4603add77848879132e63cea8.png?size=128",
    "level": 5,
@@ -87,7 +99,7 @@
    "rating": 960
   },
   {
-   "rank": 8,
+   "rank": 9,
    "username": "catio7",
    "avatar": "https://cdn.discordapp.com/avatars/1481030783312330855/7daeb33833db9d98a53dfc0f301f4078.png?size=128",
    "level": 4,
@@ -97,18 +109,6 @@
    "wins": 0,
    "losses": 4,
    "rating": 969
-  },
-  {
-   "rank": 9,
-   "username": "yamatonin",
-   "avatar": "https://cdn.discordapp.com/avatars/1361328743599312916/7fdf3e123e0a536750ced7882a0d2f0b.png?size=128",
-   "level": 4,
-   "xp": 89,
-   "ryo": 52925,
-   "clan": "The Tank Crew",
-   "wins": 1,
-   "losses": 12,
-   "rating": 941
   },
   {
    "rank": 10,
@@ -621,44 +621,44 @@
    "username": "sharkonxyz_",
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 26,
-   "xp": 8180,
-   "ryo": 729575,
+   "xp": 8320,
+   "ryo": 732071,
    "clan": "Shark Enforcers Alpha",
-   "wins": 100,
+   "wins": 101,
    "losses": 11,
-   "rating": 1391
+   "rating": 1397
   },
   {
    "rank": 3,
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 2747,
-   "ryo": 309453,
+   "xp": 2876,
+   "ryo": 313049,
    "clan": "Exiled Heavy Knight",
-   "wins": 157,
+   "wins": 158,
    "losses": 6,
-   "rating": 1457
+   "rating": 1458
   },
   {
    "rank": 4,
    "username": "trfx__",
    "avatar": "https://cdn.discordapp.com/avatars/1481032198932008980/b196dd48426088f7001f2c8a65898a8b.png?size=128",
    "level": 21,
-   "xp": 3605,
-   "ryo": 119811,
+   "xp": 3611,
+   "ryo": 119827,
    "clan": "Heaven Kingdom Domination",
    "wins": 42,
-   "losses": 8,
-   "rating": 1253
+   "losses": 9,
+   "rating": 1247
   },
   {
    "rank": 5,
    "username": "yamatonin",
    "avatar": "https://cdn.discordapp.com/avatars/1361328743599312916/7fdf3e123e0a536750ced7882a0d2f0b.png?size=128",
-   "level": 4,
-   "xp": 89,
-   "ryo": 52925,
+   "level": 6,
+   "xp": 210,
+   "ryo": 53705,
    "clan": "The Tank Crew",
    "wins": 1,
    "losses": 12,
@@ -694,7 +694,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1543478459958042715/278ec8c8a9baa3e8e3bfbb9f313a5622.png?size=128",
    "level": 7,
    "xp": 27,
-   "ryo": 30957,
+   "ryo": 30967,
    "clan": "Exiled Heavy Knight",
    "wins": 4,
    "losses": 4,
@@ -1223,36 +1223,36 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 2747,
-   "ryo": 309453,
+   "xp": 2876,
+   "ryo": 313049,
    "clan": "Exiled Heavy Knight",
-   "wins": 157,
+   "wins": 158,
    "losses": 6,
-   "rating": 1457
+   "rating": 1458
   },
   {
    "rank": 3,
    "username": "sharkonxyz_",
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 26,
-   "xp": 8180,
-   "ryo": 729575,
+   "xp": 8320,
+   "ryo": 732071,
    "clan": "Shark Enforcers Alpha",
-   "wins": 100,
+   "wins": 101,
    "losses": 11,
-   "rating": 1391
+   "rating": 1397
   },
   {
    "rank": 4,
    "username": "trfx__",
    "avatar": "https://cdn.discordapp.com/avatars/1481032198932008980/b196dd48426088f7001f2c8a65898a8b.png?size=128",
    "level": 21,
-   "xp": 3605,
-   "ryo": 119811,
+   "xp": 3611,
+   "ryo": 119827,
    "clan": "Heaven Kingdom Domination",
    "wins": 42,
-   "losses": 8,
-   "rating": 1253
+   "losses": 9,
+   "rating": 1247
   },
   {
    "rank": 5,
@@ -1260,7 +1260,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1543478459958042715/278ec8c8a9baa3e8e3bfbb9f313a5622.png?size=128",
    "level": 7,
    "xp": 27,
-   "ryo": 30957,
+   "ryo": 30967,
    "clan": "Exiled Heavy Knight",
    "wins": 4,
    "losses": 4,
@@ -1282,9 +1282,9 @@
    "rank": 7,
    "username": "yamatonin",
    "avatar": "https://cdn.discordapp.com/avatars/1361328743599312916/7fdf3e123e0a536750ced7882a0d2f0b.png?size=128",
-   "level": 4,
-   "xp": 89,
-   "ryo": 52925,
+   "level": 6,
+   "xp": 210,
+   "ryo": 53705,
    "clan": "The Tank Crew",
    "wins": 1,
    "losses": 12,
