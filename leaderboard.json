@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T15:49:17.202Z",
- "total": 130,
+ "updatedAt": "2026-11-30T16:49:17.216Z",
+ "total": 132,
  "players": [
   {
    "rank": 1,
@@ -212,7 +212,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/cb9a1509cd72230b0d4e02247df34815.png?size=128",
    "level": 1,
    "xp": 82,
-   "ryo": 110,
+   "ryo": 270,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1062,6 +1062,18 @@
   },
   {
    "rank": 39,
+   "username": "dr.x_7uun4",
+   "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/cb9a1509cd72230b0d4e02247df34815.png?size=128",
+   "level": 1,
+   "xp": 82,
+   "ryo": 270,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 40,
    "username": "l1.ldn",
    "avatar": "https://cdn.discordapp.com/avatars/610083884746670089/eaf5dc797d63697a80f75f0c79840485.png?size=128",
    "level": 1,
@@ -1073,7 +1085,7 @@
    "rating": 946
   },
   {
-   "rank": 40,
+   "rank": 41,
    "username": "__ezio__",
    "avatar": "https://cdn.discordapp.com/avatars/1533267347299635444/830a9459a58133b05c47ba959a2438b3.png?size=128",
    "level": 1,
@@ -1085,7 +1097,7 @@
    "rating": 916
   },
   {
-   "rank": 41,
+   "rank": 42,
    "username": "ylise567",
    "avatar": "https://cdn.discordapp.com/avatars/1560702717398097939/4d2bac9d41251e3b7cfe5484afa981d3.png?size=128",
    "level": 1,
@@ -1097,7 +1109,7 @@
    "rating": 989
   },
   {
-   "rank": 42,
+   "rank": 43,
    "username": "angel050105",
    "avatar": "https://cdn.discordapp.com/avatars/1534017263131164694/5e37a847f91c547ecf334893d710ac7d.png?size=128",
    "level": 1,
@@ -1109,7 +1121,7 @@
    "rating": 951
   },
   {
-   "rank": 43,
+   "rank": 44,
    "username": "_aarav.9_",
    "avatar": "https://cdn.discordapp.com/avatars/1178264750698807327/4dcc5dbf19f6b8b3575742905f7faaf2.png?size=128",
    "level": 1,
@@ -1121,7 +1133,7 @@
    "rating": 933
   },
   {
-   "rank": 44,
+   "rank": 45,
    "username": "jaja04015",
    "avatar": "https://cdn.discordapp.com/avatars/1534005938653102223/3b08a4c922b9d0b2a21453c875bb9311.png?size=128",
    "level": 1,
@@ -1133,7 +1145,7 @@
    "rating": 915
   },
   {
-   "rank": 45,
+   "rank": 46,
    "username": "samzokah",
    "avatar": "https://cdn.discordapp.com/avatars/682880706002944003/50825460c947b42bb193c63f6d7b19ec.png?size=128",
    "level": 1,
@@ -1145,7 +1157,7 @@
    "rating": 944
   },
   {
-   "rank": 46,
+   "rank": 47,
    "username": "kaminari099",
    "avatar": "https://cdn.discordapp.com/avatars/1460734940684484832/11b06024338e89227bbc88f2637d1b2c.png?size=128",
    "level": 1,
@@ -1157,7 +1169,7 @@
    "rating": 970
   },
   {
-   "rank": 47,
+   "rank": 48,
    "username": "0bito7878",
    "avatar": "https://cdn.discordapp.com/avatars/1481171106516697194/66c0981e671e15edc9a38823e754a8e3.png?size=128",
    "level": 1,
@@ -1169,7 +1181,7 @@
    "rating": 919
   },
   {
-   "rank": 48,
+   "rank": 49,
    "username": "alicel2",
    "avatar": "https://cdn.discordapp.com/avatars/765825532805382144/a328850a6b1040b42fccf5d75e0ce32d.png?size=128",
    "level": 1,
@@ -1181,7 +1193,7 @@
    "rating": 945
   },
   {
-   "rank": 49,
+   "rank": 50,
    "username": "cynthialfa_17640",
    "avatar": "https://cdn.discordapp.com/avatars/1533175781386223678/63a8205628cba5c3c8a9913e352f727c.png?size=128",
    "level": 1,
@@ -1191,18 +1203,6 @@
    "wins": 0,
    "losses": 7,
    "rating": 945
-  },
-  {
-   "rank": 50,
-   "username": "chickendacoopest",
-   "avatar": "https://cdn.discordapp.com/avatars/1558635031126085790/c95bcc4a2f000c5f7f4356fcf062dc1a.png?size=128",
-   "level": 1,
-   "xp": 6,
-   "ryo": 126,
-   "clan": null,
-   "wins": 0,
-   "losses": 1,
-   "rating": 995
   }
  ],
  "pvp": [
