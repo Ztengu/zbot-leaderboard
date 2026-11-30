@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T14:49:17.210Z",
+ "updatedAt": "2026-11-30T15:49:17.202Z",
  "total": 130,
  "players": [
   {
@@ -212,7 +212,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/cb9a1509cd72230b0d4e02247df34815.png?size=128",
    "level": 1,
    "xp": 82,
-   "ryo": 10,
+   "ryo": 110,
    "clan": null,
    "wins": 0,
    "losses": 0,
