@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T12:13:01.861Z",
+ "updatedAt": "2026-12-01T13:12:58.889Z",
  "total": 140,
  "players": [
   {
@@ -1134,6 +1134,18 @@
   },
   {
    "rank": 45,
+   "username": "be0mgyustoess",
+   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/86f47e9b69a6158cc4d1593af5207079.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 230,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 46,
    "username": "__ezio__",
    "avatar": "https://cdn.discordapp.com/avatars/1533267347299635444/830a9459a58133b05c47ba959a2438b3.png?size=128",
    "level": 1,
@@ -1145,7 +1157,7 @@
    "rating": 916
   },
   {
-   "rank": 46,
+   "rank": 47,
    "username": "ylise567",
    "avatar": "https://cdn.discordapp.com/avatars/1560702717398097939/4d2bac9d41251e3b7cfe5484afa981d3.png?size=128",
    "level": 1,
@@ -1155,18 +1167,6 @@
    "wins": 0,
    "losses": 3,
    "rating": 989
-  },
-  {
-   "rank": 47,
-   "username": "be0mgyustoess",
-   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/86f47e9b69a6158cc4d1593af5207079.png?size=128",
-   "level": 1,
-   "xp": 0,
-   "ryo": 200,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 48,
