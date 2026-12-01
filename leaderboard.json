@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T16:12:58.876Z",
+ "updatedAt": "2026-12-01T17:12:58.894Z",
  "total": 141,
  "players": [
   {
@@ -954,6 +954,18 @@
   },
   {
    "rank": 30,
+   "username": "matthias_022",
+   "avatar": "https://cdn.discordapp.com/avatars/1231886491576172639/9b75fc363545da7bfc85008ab882173b.png?size=128",
+   "level": 1,
+   "xp": 12,
+   "ryo": 472,
+   "clan": null,
+   "wins": 0,
+   "losses": 2,
+   "rating": 987
+  },
+  {
+   "rank": 31,
    "username": "delia_xx",
    "avatar": "https://cdn.discordapp.com/avatars/1369577399053844512/a_64ad1fa33657945ef84c6db7acaa088f.png?size=128",
    "level": 1,
@@ -963,18 +975,6 @@
    "wins": 0,
    "losses": 10,
    "rating": 956
-  },
-  {
-   "rank": 31,
-   "username": "matthias_022",
-   "avatar": "https://cdn.discordapp.com/avatars/1231886491576172639/9b75fc363545da7bfc85008ab882173b.png?size=128",
-   "level": 1,
-   "xp": 12,
-   "ryo": 462,
-   "clan": null,
-   "wins": 0,
-   "losses": 2,
-   "rating": 987
   },
   {
    "rank": 32,
