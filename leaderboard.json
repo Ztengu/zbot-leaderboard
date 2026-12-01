@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-01T05:36:43.887Z",
- "total": 139,
+ "updatedAt": "2026-12-01T08:36:43.888Z",
+ "total": 140,
  "players": [
   {
    "rank": 1,
@@ -31,12 +31,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 3473,
-   "ryo": 320117,
+   "xp": 3656,
+   "ryo": 321288,
    "clan": "Exiled Heavy Knight",
-   "wins": 161,
+   "wins": 162,
    "losses": 6,
-   "rating": 1461
+   "rating": 1462
   },
   {
    "rank": 4,
@@ -128,7 +128,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/cb9a1509cd72230b0d4e02247df34815.png?size=128",
    "level": 2,
    "xp": 82,
-   "ryo": 820,
+   "ryo": 850,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -340,6 +340,18 @@
   },
   {
    "rank": 29,
+   "username": "tlu2",
+   "avatar": "https://cdn.discordapp.com/avatars/398833395062538250/694d46d5d402578aff7c6d780a245ace.png?size=128",
+   "level": 1,
+   "xp": 64,
+   "ryo": 423,
+   "clan": null,
+   "wins": 0,
+   "losses": 10,
+   "rating": 946
+  },
+  {
+   "rank": 30,
    "username": "jaja04015",
    "avatar": "https://cdn.discordapp.com/avatars/1534005938653102223/3b08a4c922b9d0b2a21453c875bb9311.png?size=128",
    "level": 1,
@@ -351,7 +363,7 @@
    "rating": 915
   },
   {
-   "rank": 30,
+   "rank": 31,
    "username": "geekatie",
    "avatar": "https://cdn.discordapp.com/avatars/1458602490068078655/c4b91475bb816fb11e146ae5fe6fa12e.png?size=128",
    "level": 1,
@@ -363,7 +375,7 @@
    "rating": 935
   },
   {
-   "rank": 31,
+   "rank": 32,
    "username": "angel050105",
    "avatar": "https://cdn.discordapp.com/avatars/1534017263131164694/5e37a847f91c547ecf334893d710ac7d.png?size=128",
    "level": 1,
@@ -373,18 +385,6 @@
    "wins": 0,
    "losses": 9,
    "rating": 951
-  },
-  {
-   "rank": 32,
-   "username": "tlu2",
-   "avatar": "https://cdn.discordapp.com/avatars/398833395062538250/694d46d5d402578aff7c6d780a245ace.png?size=128",
-   "level": 1,
-   "xp": 58,
-   "ryo": 407,
-   "clan": null,
-   "wins": 0,
-   "losses": 9,
-   "rating": 947
   },
   {
    "rank": 33,
@@ -633,12 +633,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 3473,
-   "ryo": 320117,
+   "xp": 3656,
+   "ryo": 321288,
    "clan": "Exiled Heavy Knight",
-   "wins": 161,
+   "wins": 162,
    "losses": 6,
-   "rating": 1461
+   "rating": 1462
   },
   {
    "rank": 4,
@@ -874,7 +874,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/cb9a1509cd72230b0d4e02247df34815.png?size=128",
    "level": 2,
    "xp": 82,
-   "ryo": 820,
+   "ryo": 850,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -934,7 +934,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1033554553594974279/1b9b764ed4d5e2559e019a59c84e492e.png?size=128",
    "level": 1,
    "xp": 18,
-   "ryo": 518,
+   "ryo": 528,
    "clan": null,
    "wins": 0,
    "losses": 3,
@@ -1005,12 +1005,12 @@
    "username": "tlu2",
    "avatar": "https://cdn.discordapp.com/avatars/398833395062538250/694d46d5d402578aff7c6d780a245ace.png?size=128",
    "level": 1,
-   "xp": 58,
-   "ryo": 407,
+   "xp": 64,
+   "ryo": 423,
    "clan": null,
    "wins": 0,
-   "losses": 9,
-   "rating": 947
+   "losses": 10,
+   "rating": 946
   },
   {
    "rank": 35,
@@ -1223,12 +1223,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 3473,
-   "ryo": 320117,
+   "xp": 3656,
+   "ryo": 321288,
    "clan": "Exiled Heavy Knight",
-   "wins": 161,
+   "wins": 162,
    "losses": 6,
-   "rating": 1461
+   "rating": 1462
   },
   {
    "rank": 3,
