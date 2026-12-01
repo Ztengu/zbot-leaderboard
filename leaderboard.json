@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T20:12:58.827Z",
+ "updatedAt": "2026-12-01T21:12:58.877Z",
  "total": 141,
  "players": [
   {
@@ -946,7 +946,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/dde1147f0060779e60a244462c3635d2.png?size=128",
    "level": 1,
    "xp": 0,
-   "ryo": 480,
+   "ryo": 490,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1038,11 +1038,11 @@
   },
   {
    "rank": 37,
-   "username": "snaccco",
-   "avatar": "https://cdn.discordapp.com/avatars/529749356870631425/cf1cd019d1027f158687e81006b73cab.png?size=128",
+   "username": "be0mgyustoess",
+   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/86f47e9b69a6158cc4d1593af5207079.png?size=128",
    "level": 1,
-   "xp": 65,
-   "ryo": 370,
+   "xp": 0,
+   "ryo": 410,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1050,10 +1050,10 @@
   },
   {
    "rank": 38,
-   "username": "be0mgyustoess",
-   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/86f47e9b69a6158cc4d1593af5207079.png?size=128",
+   "username": "snaccco",
+   "avatar": "https://cdn.discordapp.com/avatars/529749356870631425/cf1cd019d1027f158687e81006b73cab.png?size=128",
    "level": 1,
-   "xp": 0,
+   "xp": 65,
    "ryo": 370,
    "clan": null,
    "wins": 0,
