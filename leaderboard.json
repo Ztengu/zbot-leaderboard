@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-11-30T23:49:17.207Z",
- "total": 138,
+ "updatedAt": "2026-12-01T00:49:17.210Z",
+ "total": 139,
  "players": [
   {
    "rank": 1,
@@ -8,7 +8,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 131449,
-   "ryo": 11940435,
+   "ryo": 11940445,
    "clan": "The Tank Crew",
    "wins": 168,
    "losses": 0,
@@ -80,7 +80,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1361328743599312916/7fdf3e123e0a536750ced7882a0d2f0b.png?size=128",
    "level": 6,
    "xp": 210,
-   "ryo": 53735,
+   "ryo": 53755,
    "clan": "The Tank Crew",
    "wins": 1,
    "losses": 12,
@@ -610,7 +610,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 131449,
-   "ryo": 11940435,
+   "ryo": 11940445,
    "clan": "The Tank Crew",
    "wins": 168,
    "losses": 0,
@@ -658,7 +658,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1361328743599312916/7fdf3e123e0a536750ced7882a0d2f0b.png?size=128",
    "level": 6,
    "xp": 210,
-   "ryo": 53735,
+   "ryo": 53755,
    "clan": "The Tank Crew",
    "wins": 1,
    "losses": 12,
@@ -1062,6 +1062,18 @@
   },
   {
    "rank": 39,
+   "username": "ktz.5",
+   "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/dde1147f0060779e60a244462c3635d2.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 280,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 40,
    "username": "smolboi6539",
    "avatar": "https://cdn.discordapp.com/avatars/668769553861574659/0dfcda363108f0c3c392a2e2e57cf126.png?size=128",
    "level": 1,
@@ -1073,7 +1085,7 @@
    "rating": 935
   },
   {
-   "rank": 40,
+   "rank": 41,
    "username": "_zeno_69",
    "avatar": "https://cdn.discordapp.com/avatars/388202657069662209/6244277aad809af6156ee633a39c326b.png?size=128",
    "level": 1,
@@ -1085,7 +1097,7 @@
    "rating": 1000
   },
   {
-   "rank": 41,
+   "rank": 42,
    "username": "l1.ldn",
    "avatar": "https://cdn.discordapp.com/avatars/610083884746670089/eaf5dc797d63697a80f75f0c79840485.png?size=128",
    "level": 1,
@@ -1097,7 +1109,7 @@
    "rating": 946
   },
   {
-   "rank": 42,
+   "rank": 43,
    "username": "vxmpnextdoor",
    "avatar": "https://cdn.discordapp.com/avatars/684512122524401756/78ed7252adbdfae0a089f06df3826274.png?size=128",
    "level": 1,
@@ -1109,7 +1121,7 @@
    "rating": 1000
   },
   {
-   "rank": 43,
+   "rank": 44,
    "username": "__ezio__",
    "avatar": "https://cdn.discordapp.com/avatars/1533267347299635444/830a9459a58133b05c47ba959a2438b3.png?size=128",
    "level": 1,
@@ -1121,7 +1133,7 @@
    "rating": 916
   },
   {
-   "rank": 44,
+   "rank": 45,
    "username": "ylise567",
    "avatar": "https://cdn.discordapp.com/avatars/1560702717398097939/4d2bac9d41251e3b7cfe5484afa981d3.png?size=128",
    "level": 1,
@@ -1133,7 +1145,7 @@
    "rating": 989
   },
   {
-   "rank": 45,
+   "rank": 46,
    "username": "angel050105",
    "avatar": "https://cdn.discordapp.com/avatars/1534017263131164694/5e37a847f91c547ecf334893d710ac7d.png?size=128",
    "level": 1,
@@ -1145,7 +1157,7 @@
    "rating": 951
   },
   {
-   "rank": 46,
+   "rank": 47,
    "username": "_aarav.9_",
    "avatar": "https://cdn.discordapp.com/avatars/1178264750698807327/4dcc5dbf19f6b8b3575742905f7faaf2.png?size=128",
    "level": 1,
@@ -1157,7 +1169,7 @@
    "rating": 933
   },
   {
-   "rank": 47,
+   "rank": 48,
    "username": "jaja04015",
    "avatar": "https://cdn.discordapp.com/avatars/1534005938653102223/3b08a4c922b9d0b2a21453c875bb9311.png?size=128",
    "level": 1,
@@ -1169,7 +1181,19 @@
    "rating": 915
   },
   {
-   "rank": 48,
+   "rank": 49,
+   "username": "be0mgyustoess",
+   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/86f47e9b69a6158cc4d1593af5207079.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 170,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 50,
    "username": "samzokah",
    "avatar": "https://cdn.discordapp.com/avatars/682880706002944003/50825460c947b42bb193c63f6d7b19ec.png?size=128",
    "level": 1,
@@ -1179,30 +1203,6 @@
    "wins": 0,
    "losses": 10,
    "rating": 944
-  },
-  {
-   "rank": 49,
-   "username": "kaminari099",
-   "avatar": "https://cdn.discordapp.com/avatars/1460734940684484832/11b06024338e89227bbc88f2637d1b2c.png?size=128",
-   "level": 1,
-   "xp": 31,
-   "ryo": 151,
-   "clan": null,
-   "wins": 0,
-   "losses": 5,
-   "rating": 970
-  },
-  {
-   "rank": 50,
-   "username": "0bito7878",
-   "avatar": "https://cdn.discordapp.com/avatars/1481171106516697194/66c0981e671e15edc9a38823e754a8e3.png?size=128",
-   "level": 1,
-   "xp": 57,
-   "ryo": 149,
-   "clan": null,
-   "wins": 0,
-   "losses": 9,
-   "rating": 919
   }
  ],
  "pvp": [
@@ -1212,7 +1212,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 131449,
-   "ryo": 11940435,
+   "ryo": 11940445,
    "clan": "The Tank Crew",
    "wins": 168,
    "losses": 0,
@@ -1284,7 +1284,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1361328743599312916/7fdf3e123e0a536750ced7882a0d2f0b.png?size=128",
    "level": 6,
    "xp": 210,
-   "ryo": 53735,
+   "ryo": 53755,
    "clan": "The Tank Crew",
    "wins": 1,
    "losses": 12,
