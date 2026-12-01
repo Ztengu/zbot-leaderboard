@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T00:49:17.210Z",
+ "updatedAt": "2026-12-01T02:49:17.230Z",
  "total": 139,
  "players": [
   {
@@ -43,12 +43,12 @@
    "username": "trfx__",
    "avatar": "https://cdn.discordapp.com/avatars/1481032198932008980/b196dd48426088f7001f2c8a65898a8b.png?size=128",
    "level": 22,
-   "xp": 113,
-   "ryo": 130742,
+   "xp": 256,
+   "ryo": 132552,
    "clan": "Heaven Kingdom Domination",
-   "wins": 43,
+   "wins": 44,
    "losses": 9,
-   "rating": 1250
+   "rating": 1253
   },
   {
    "rank": 5,
@@ -256,8 +256,20 @@
   },
   {
    "rank": 22,
+   "username": "unknown_devil0993",
+   "avatar": "https://cdn.discordapp.com/avatars/1120011423112765440/b70cac97953cbcebef982c1702b925ba.png?size=128",
+   "level": 1,
+   "xp": 70,
+   "ryo": 1081,
+   "clan": null,
+   "wins": 0,
+   "losses": 11,
+   "rating": 919
+  },
+  {
+   "rank": 23,
    "username": "smolboi6539",
-   "avatar": "https://cdn.discordapp.com/avatars/668769553861574659/0dfcda363108f0c3c392a2e2e57cf126.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/668769553861574659/d644b5ad182c1919a538a7dd34def75a.png?size=128",
    "level": 1,
    "xp": 70,
    "ryo": 272,
@@ -267,7 +279,7 @@
    "rating": 935
   },
   {
-   "rank": 23,
+   "rank": 24,
    "username": "yc_84",
    "avatar": "https://cdn.discordapp.com/avatars/862537041400299530/a8e250433fbc5410350fa1d7eca9c1a3.png?size=128",
    "level": 1,
@@ -279,7 +291,7 @@
    "rating": 940
   },
   {
-   "rank": 24,
+   "rank": 25,
    "username": "_aarav.9_",
    "avatar": "https://cdn.discordapp.com/avatars/1178264750698807327/4dcc5dbf19f6b8b3575742905f7faaf2.png?size=128",
    "level": 1,
@@ -291,7 +303,7 @@
    "rating": 933
   },
   {
-   "rank": 25,
+   "rank": 26,
    "username": "samzokah",
    "avatar": "https://cdn.discordapp.com/avatars/682880706002944003/50825460c947b42bb193c63f6d7b19ec.png?size=128",
    "level": 1,
@@ -303,7 +315,7 @@
    "rating": 944
   },
   {
-   "rank": 26,
+   "rank": 27,
    "username": "delia_xx",
    "avatar": "https://cdn.discordapp.com/avatars/1369577399053844512/a_64ad1fa33657945ef84c6db7acaa088f.png?size=128",
    "level": 1,
@@ -315,7 +327,7 @@
    "rating": 956
   },
   {
-   "rank": 27,
+   "rank": 28,
    "username": "snaccco",
    "avatar": "https://cdn.discordapp.com/avatars/529749356870631425/cf1cd019d1027f158687e81006b73cab.png?size=128",
    "level": 1,
@@ -325,18 +337,6 @@
    "wins": 0,
    "losses": 0,
    "rating": 1000
-  },
-  {
-   "rank": 28,
-   "username": "unknown_devil0993",
-   "avatar": "https://cdn.discordapp.com/avatars/1120011423112765440/b70cac97953cbcebef982c1702b925ba.png?size=128",
-   "level": 1,
-   "xp": 64,
-   "ryo": 1065,
-   "clan": null,
-   "wins": 0,
-   "losses": 10,
-   "rating": 923
   },
   {
    "rank": 29,
@@ -645,12 +645,12 @@
    "username": "trfx__",
    "avatar": "https://cdn.discordapp.com/avatars/1481032198932008980/b196dd48426088f7001f2c8a65898a8b.png?size=128",
    "level": 22,
-   "xp": 113,
-   "ryo": 130742,
+   "xp": 256,
+   "ryo": 132552,
    "clan": "Heaven Kingdom Domination",
-   "wins": 43,
+   "wins": 44,
    "losses": 9,
-   "rating": 1250
+   "rating": 1253
   },
   {
    "rank": 5,
@@ -849,12 +849,12 @@
    "username": "unknown_devil0993",
    "avatar": "https://cdn.discordapp.com/avatars/1120011423112765440/b70cac97953cbcebef982c1702b925ba.png?size=128",
    "level": 1,
-   "xp": 64,
-   "ryo": 1065,
+   "xp": 70,
+   "ryo": 1081,
    "clan": null,
    "wins": 0,
-   "losses": 10,
-   "rating": 923
+   "losses": 11,
+   "rating": 919
   },
   {
    "rank": 22,
@@ -1075,7 +1075,7 @@
   {
    "rank": 40,
    "username": "smolboi6539",
-   "avatar": "https://cdn.discordapp.com/avatars/668769553861574659/0dfcda363108f0c3c392a2e2e57cf126.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/668769553861574659/d644b5ad182c1919a538a7dd34def75a.png?size=128",
    "level": 1,
    "xp": 70,
    "ryo": 272,
@@ -1247,12 +1247,12 @@
    "username": "trfx__",
    "avatar": "https://cdn.discordapp.com/avatars/1481032198932008980/b196dd48426088f7001f2c8a65898a8b.png?size=128",
    "level": 22,
-   "xp": 113,
-   "ryo": 130742,
+   "xp": 256,
+   "ryo": 132552,
    "clan": "Heaven Kingdom Domination",
-   "wins": 43,
+   "wins": 44,
    "losses": 9,
-   "rating": 1250
+   "rating": 1253
   },
   {
    "rank": 5,
