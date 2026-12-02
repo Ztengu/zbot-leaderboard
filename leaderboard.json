@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T19:52:18.157Z",
+ "updatedAt": "2026-12-02T20:52:18.102Z",
  "total": 144,
  "players": [
   {
@@ -112,6 +112,18 @@
   },
   {
    "rank": 10,
+   "username": "matthias_022",
+   "avatar": "https://cdn.discordapp.com/avatars/1231886491576172639/9b75fc363545da7bfc85008ab882173b.png?size=128",
+   "level": 4,
+   "xp": 23,
+   "ryo": 1242,
+   "clan": null,
+   "wins": 0,
+   "losses": 2,
+   "rating": 987
+  },
+  {
+   "rank": 11,
    "username": "dr.x_7uun4",
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/cb9a1509cd72230b0d4e02247df34815.png?size=128",
    "level": 4,
@@ -121,18 +133,6 @@
    "wins": 0,
    "losses": 0,
    "rating": 1000
-  },
-  {
-   "rank": 11,
-   "username": "matthias_022",
-   "avatar": "https://cdn.discordapp.com/avatars/1231886491576172639/9b75fc363545da7bfc85008ab882173b.png?size=128",
-   "level": 3,
-   "xp": 67,
-   "ryo": 1062,
-   "clan": null,
-   "wins": 0,
-   "losses": 2,
-   "rating": 987
   },
   {
    "rank": 12,
@@ -846,6 +846,18 @@
   },
   {
    "rank": 21,
+   "username": "matthias_022",
+   "avatar": "https://cdn.discordapp.com/avatars/1231886491576172639/9b75fc363545da7bfc85008ab882173b.png?size=128",
+   "level": 4,
+   "xp": 23,
+   "ryo": 1242,
+   "clan": null,
+   "wins": 0,
+   "losses": 2,
+   "rating": 987
+  },
+  {
+   "rank": 22,
    "username": "baseddr.",
    "avatar": "https://cdn.discordapp.com/avatars/1042982216373903490/267c50a8e9c2eda4a21cda7f287a41e7.png?size=128",
    "level": 1,
@@ -857,7 +869,7 @@
    "rating": 985
   },
   {
-   "rank": 22,
+   "rank": 23,
    "username": "unknown_devil0993",
    "avatar": "https://cdn.discordapp.com/avatars/1120011423112765440/b70cac97953cbcebef982c1702b925ba.png?size=128",
    "level": 1,
@@ -867,18 +879,6 @@
    "wins": 0,
    "losses": 11,
    "rating": 919
-  },
-  {
-   "rank": 23,
-   "username": "matthias_022",
-   "avatar": "https://cdn.discordapp.com/avatars/1231886491576172639/9b75fc363545da7bfc85008ab882173b.png?size=128",
-   "level": 3,
-   "xp": 67,
-   "ryo": 1062,
-   "clan": null,
-   "wins": 0,
-   "losses": 2,
-   "rating": 987
   },
   {
    "rank": 24,
