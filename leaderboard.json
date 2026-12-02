@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T20:52:18.102Z",
+ "updatedAt": "2026-12-02T21:52:18.056Z",
  "total": 144,
  "players": [
   {
@@ -116,7 +116,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1231886491576172639/9b75fc363545da7bfc85008ab882173b.png?size=128",
    "level": 4,
    "xp": 23,
-   "ryo": 1242,
+   "ryo": 1302,
    "clan": null,
    "wins": 0,
    "losses": 2,
@@ -176,7 +176,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/dde1147f0060779e60a244462c3635d2.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 670,
+   "ryo": 680,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -850,7 +850,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1231886491576172639/9b75fc363545da7bfc85008ab882173b.png?size=128",
    "level": 4,
    "xp": 23,
-   "ryo": 1242,
+   "ryo": 1302,
    "clan": null,
    "wins": 0,
    "losses": 2,
@@ -946,7 +946,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/dde1147f0060779e60a244462c3635d2.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 670,
+   "ryo": 680,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1026,6 +1026,18 @@
   },
   {
    "rank": 36,
+   "username": "be0mgyustoess",
+   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/86f47e9b69a6158cc4d1593af5207079.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 430,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 37,
    "username": "yc_84",
    "avatar": "https://cdn.discordapp.com/avatars/862537041400299530/a8e250433fbc5410350fa1d7eca9c1a3.png?size=128",
    "level": 1,
@@ -1037,7 +1049,7 @@
    "rating": 940
   },
   {
-   "rank": 37,
+   "rank": 38,
    "username": "tlu2",
    "avatar": "https://cdn.discordapp.com/avatars/398833395062538250/694d46d5d402578aff7c6d780a245ace.png?size=128",
    "level": 1,
@@ -1047,18 +1059,6 @@
    "wins": 0,
    "losses": 10,
    "rating": 946
-  },
-  {
-   "rank": 38,
-   "username": "be0mgyustoess",
-   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/86f47e9b69a6158cc4d1593af5207079.png?size=128",
-   "level": 1,
-   "xp": 0,
-   "ryo": 420,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 39,
