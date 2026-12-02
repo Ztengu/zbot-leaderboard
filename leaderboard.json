@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-02T08:52:18.037Z",
- "total": 142,
+ "updatedAt": "2026-12-02T10:52:18.146Z",
+ "total": 143,
  "players": [
   {
    "rank": 1,
@@ -32,7 +32,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
    "xp": 4004,
-   "ryo": 330852,
+   "ryo": 330882,
    "clan": "Exiled Heavy Knight",
    "wins": 163,
    "losses": 6,
@@ -634,7 +634,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
    "xp": 4004,
-   "ryo": 330852,
+   "ryo": 330882,
    "clan": "Exiled Heavy Knight",
    "wins": 163,
    "losses": 6,
@@ -1224,7 +1224,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
    "xp": 4004,
-   "ryo": 330852,
+   "ryo": 330882,
    "clan": "Exiled Heavy Knight",
    "wins": 163,
    "losses": 6,
