@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T16:52:18.077Z",
+ "updatedAt": "2026-12-04T18:52:18.087Z",
  "total": 146,
  "players": [
   {
@@ -128,7 +128,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/945d5266be05c5b1eb40aa6ba69a92fc.png?size=128",
    "level": 4,
    "xp": 18,
-   "ryo": 2280,
+   "ryo": 2320,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -200,7 +200,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/85c50c2ae62e0d076713932fda6320ac.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 700,
+   "ryo": 760,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -802,7 +802,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/945d5266be05c5b1eb40aa6ba69a92fc.png?size=128",
    "level": 4,
    "xp": 18,
-   "ryo": 2280,
+   "ryo": 2320,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -942,6 +942,18 @@
   },
   {
    "rank": 29,
+   "username": "ktz.5",
+   "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/85c50c2ae62e0d076713932fda6320ac.png?size=128",
+   "level": 2,
+   "xp": 0,
+   "ryo": 760,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 30,
    "username": "nariyah008",
    "avatar": "https://cdn.discordapp.com/avatars/1551201005369298969/8cc3370119228ca9cf29d5f04282a23a.png?size=128",
    "level": 2,
@@ -953,7 +965,7 @@
    "rating": 1000
   },
   {
-   "rank": 30,
+   "rank": 31,
    "username": ".nextar",
    "avatar": "https://cdn.discordapp.com/avatars/1033554553594974279/1b9b764ed4d5e2559e019a59c84e492e.png?size=128",
    "level": 2,
@@ -963,18 +975,6 @@
    "wins": 0,
    "losses": 3,
    "rating": 982
-  },
-  {
-   "rank": 31,
-   "username": "ktz.5",
-   "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/85c50c2ae62e0d076713932fda6320ac.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 700,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 32,
