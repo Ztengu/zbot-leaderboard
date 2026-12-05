@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T19:52:18.110Z",
+ "updatedAt": "2026-12-05T20:52:18.102Z",
  "total": 148,
  "players": [
   {
@@ -20,7 +20,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 27,
    "xp": 204,
-   "ryo": 668860,
+   "ryo": 668880,
    "clan": "Shark Enforcers Alpha",
    "wins": 103,
    "losses": 11,
@@ -128,7 +128,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/945d5266be05c5b1eb40aa6ba69a92fc.png?size=128",
    "level": 4,
    "xp": 18,
-   "ryo": 2410,
+   "ryo": 2440,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -341,7 +341,7 @@
   {
    "rank": 29,
    "username": "_aarav.9_",
-   "avatar": "https://cdn.discordapp.com/avatars/1178264750698807327/4dcc5dbf19f6b8b3575742905f7faaf2.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1178264750698807327/e8fbce9f072fe659ed88f7e1a73bd7d8.png?size=128",
    "level": 1,
    "xp": 68,
    "ryo": 175,
@@ -622,7 +622,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 27,
    "xp": 204,
-   "ryo": 668860,
+   "ryo": 668880,
    "clan": "Shark Enforcers Alpha",
    "wins": 103,
    "losses": 11,
@@ -814,7 +814,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/945d5266be05c5b1eb40aa6ba69a92fc.png?size=128",
    "level": 4,
    "xp": 18,
-   "ryo": 2410,
+   "ryo": 2440,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1170,6 +1170,18 @@
   },
   {
    "rank": 48,
+   "username": "rainbow04747",
+   "avatar": "https://cdn.discordapp.com/avatars/1497976057817595906/d4635a9d2b0909d2e412b362dc0f6a28.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 210,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 49,
    "username": "ylise567",
    "avatar": "https://cdn.discordapp.com/avatars/1560702717398097939/4d2bac9d41251e3b7cfe5484afa981d3.png?size=128",
    "level": 1,
@@ -1179,18 +1191,6 @@
    "wins": 0,
    "losses": 3,
    "rating": 989
-  },
-  {
-   "rank": 49,
-   "username": "rainbow04747",
-   "avatar": "https://cdn.discordapp.com/avatars/1497976057817595906/d4635a9d2b0909d2e412b362dc0f6a28.png?size=128",
-   "level": 1,
-   "xp": 0,
-   "ryo": 200,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 50,
@@ -1236,7 +1236,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 27,
    "xp": 204,
-   "ryo": 668860,
+   "ryo": 668880,
    "clan": "Shark Enforcers Alpha",
    "wins": 103,
    "losses": 11,
