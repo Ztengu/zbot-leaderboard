@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T07:52:18.098Z",
+ "updatedAt": "2026-12-05T08:52:18.095Z",
  "total": 148,
  "players": [
   {
@@ -31,12 +31,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 4004,
-   "ryo": 335672,
+   "xp": 6141,
+   "ryo": 348738,
    "clan": "Exiled Heavy Knight",
-   "wins": 163,
+   "wins": 164,
    "losses": 6,
-   "rating": 1463
+   "rating": 1464
   },
   {
    "rank": 4,
@@ -128,7 +128,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/945d5266be05c5b1eb40aa6ba69a92fc.png?size=128",
    "level": 4,
    "xp": 18,
-   "ryo": 2360,
+   "ryo": 2370,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -633,12 +633,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 4004,
-   "ryo": 335672,
+   "xp": 6141,
+   "ryo": 348738,
    "clan": "Exiled Heavy Knight",
-   "wins": 163,
+   "wins": 164,
    "losses": 6,
-   "rating": 1463
+   "rating": 1464
   },
   {
    "rank": 4,
@@ -802,7 +802,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/945d5266be05c5b1eb40aa6ba69a92fc.png?size=128",
    "level": 4,
    "xp": 18,
-   "ryo": 2360,
+   "ryo": 2370,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1223,12 +1223,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 4004,
-   "ryo": 335672,
+   "xp": 6141,
+   "ryo": 348738,
    "clan": "Exiled Heavy Knight",
-   "wins": 163,
+   "wins": 164,
    "losses": 6,
-   "rating": 1463
+   "rating": 1464
   },
   {
    "rank": 3,
