@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T14:52:18.128Z",
+ "updatedAt": "2026-12-06T15:52:18.116Z",
  "total": 150,
  "players": [
   {
@@ -128,7 +128,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
    "level": 4,
    "xp": 18,
-   "ryo": 2660,
+   "ryo": 2670,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -802,7 +802,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
    "level": 4,
    "xp": 18,
-   "ryo": 2660,
+   "ryo": 2670,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1134,6 +1134,18 @@
   },
   {
    "rank": 45,
+   "username": "nishikawarin",
+   "avatar": "https://cdn.discordapp.com/avatars/1562112041270116524/69c60a10bcf09501cb870a73a32f4a88.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 250,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 46,
    "username": "l1.ldn",
    "avatar": "https://cdn.discordapp.com/avatars/610083884746670089/eaf5dc797d63697a80f75f0c79840485.png?size=128",
    "level": 1,
@@ -1143,18 +1155,6 @@
    "wins": 0,
    "losses": 6,
    "rating": 946
-  },
-  {
-   "rank": 46,
-   "username": "nishikawarin",
-   "avatar": "https://cdn.discordapp.com/avatars/1562112041270116524/69c60a10bcf09501cb870a73a32f4a88.png?size=128",
-   "level": 1,
-   "xp": 0,
-   "ryo": 230,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 47,
