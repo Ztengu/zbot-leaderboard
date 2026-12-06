@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T12:52:18.127Z",
+ "updatedAt": "2026-12-06T13:52:18.129Z",
  "total": 150,
  "players": [
   {
@@ -128,7 +128,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
    "level": 4,
    "xp": 18,
-   "ryo": 2570,
+   "ryo": 2630,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -212,7 +212,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/92106987a23f3e4ddecea9a69ea1bfee.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 690,
+   "ryo": 710,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -802,7 +802,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
    "level": 4,
    "xp": 18,
-   "ryo": 2570,
+   "ryo": 2630,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -982,7 +982,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/92106987a23f3e4ddecea9a69ea1bfee.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 690,
+   "ryo": 710,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1146,6 +1146,18 @@
   },
   {
    "rank": 46,
+   "username": "nishikawarin",
+   "avatar": "https://cdn.discordapp.com/avatars/1562112041270116524/69c60a10bcf09501cb870a73a32f4a88.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 230,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 47,
    "username": "vxmpnextdoor",
    "avatar": "https://cdn.discordapp.com/avatars/684512122524401756/78ed7252adbdfae0a089f06df3826274.png?size=128",
    "level": 1,
@@ -1157,7 +1169,7 @@
    "rating": 1000
   },
   {
-   "rank": 47,
+   "rank": 48,
    "username": "__ezio__",
    "avatar": "https://cdn.discordapp.com/avatars/1533267347299635444/830a9459a58133b05c47ba959a2438b3.png?size=128",
    "level": 1,
@@ -1169,7 +1181,7 @@
    "rating": 916
   },
   {
-   "rank": 48,
+   "rank": 49,
    "username": "rainbow04747",
    "avatar": "https://cdn.discordapp.com/avatars/1497976057817595906/d4635a9d2b0909d2e412b362dc0f6a28.png?size=128",
    "level": 1,
@@ -1181,7 +1193,7 @@
    "rating": 1000
   },
   {
-   "rank": 49,
+   "rank": 50,
    "username": "ylise567",
    "avatar": "https://cdn.discordapp.com/avatars/1560702717398097939/4d2bac9d41251e3b7cfe5484afa981d3.png?size=128",
    "level": 1,
@@ -1191,18 +1203,6 @@
    "wins": 0,
    "losses": 3,
    "rating": 989
-  },
-  {
-   "rank": 50,
-   "username": "angel050105",
-   "avatar": "https://cdn.discordapp.com/avatars/1534017263131164694/5e37a847f91c547ecf334893d710ac7d.png?size=128",
-   "level": 1,
-   "xp": 59,
-   "ryo": 182,
-   "clan": null,
-   "wins": 0,
-   "losses": 9,
-   "rating": 951
   }
  ],
  "pvp": [
