@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T21:51:03.101Z",
+ "updatedAt": "2026-12-07T22:51:03.044Z",
  "total": 160,
  "players": [
   {
@@ -104,7 +104,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
    "level": 6,
    "xp": 139,
-   "ryo": 5200,
+   "ryo": 5220,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -140,7 +140,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/3235c782f4f5d759cc2fe0f97198a060.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1900,
+   "ryo": 1910,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -766,7 +766,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
    "level": 6,
    "xp": 139,
-   "ryo": 5200,
+   "ryo": 5220,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -850,7 +850,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/3235c782f4f5d759cc2fe0f97198a060.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1900,
+   "ryo": 1910,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1026,6 +1026,18 @@
   },
   {
    "rank": 36,
+   "username": "kakashi_hatake___team7",
+   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/0643ef75341668693f55a6ae7b718bd4.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 480,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 37,
    "username": "delia_xx",
    "avatar": "https://cdn.discordapp.com/avatars/1369577399053844512/a_64ad1fa33657945ef84c6db7acaa088f.png?size=128",
    "level": 1,
@@ -1035,18 +1047,6 @@
    "wins": 0,
    "losses": 10,
    "rating": 956
-  },
-  {
-   "rank": 37,
-   "username": "kakashi_hatake___team7",
-   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/d10cc2e6e1486bdf0f1dbfa5470f1e25.png?size=128",
-   "level": 1,
-   "xp": 0,
-   "ryo": 470,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 38,
