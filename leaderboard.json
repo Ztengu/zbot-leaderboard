@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T12:51:03.928Z",
+ "updatedAt": "2026-12-07T13:51:06.041Z",
  "total": 155,
  "players": [
   {
@@ -104,7 +104,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
    "level": 6,
    "xp": 139,
-   "ryo": 5140,
+   "ryo": 5160,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -236,7 +236,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1358431217006936084/fcb3465a57d8b9821f0cc32ce913b080.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 730,
+   "ryo": 800,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -766,7 +766,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
    "level": 6,
    "xp": 139,
-   "ryo": 5140,
+   "ryo": 5160,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -954,6 +954,18 @@
   },
   {
    "rank": 30,
+   "username": "aljohnultrakill1234",
+   "avatar": "https://cdn.discordapp.com/avatars/1358431217006936084/fcb3465a57d8b9821f0cc32ce913b080.png?size=128",
+   "level": 2,
+   "xp": 0,
+   "ryo": 800,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 31,
    "username": ".nextar",
    "avatar": "https://cdn.discordapp.com/avatars/1033554553594974279/1b9b764ed4d5e2559e019a59c84e492e.png?size=128",
    "level": 2,
@@ -965,7 +977,7 @@
    "rating": 982
   },
   {
-   "rank": 31,
+   "rank": 32,
    "username": "rnlartix74_ytb_03308",
    "avatar": "https://cdn.discordapp.com/avatars/1456780321029881878/3e8ef8dbde8163e812eb6dcb9d65318f.png?size=128",
    "level": 2,
@@ -977,24 +989,12 @@
    "rating": 996
   },
   {
-   "rank": 32,
+   "rank": 33,
    "username": "nariyah008",
    "avatar": "https://cdn.discordapp.com/avatars/1551201005369298969/8cc3370119228ca9cf29d5f04282a23a.png?size=128",
    "level": 2,
    "xp": 0,
    "ryo": 750,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
-  },
-  {
-   "rank": 33,
-   "username": "aljohnultrakill1234",
-   "avatar": "https://cdn.discordapp.com/avatars/1358431217006936084/fcb3465a57d8b9821f0cc32ce913b080.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 730,
    "clan": null,
    "wins": 0,
    "losses": 0,
