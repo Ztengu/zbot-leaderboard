@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T11:51:05.570Z",
+ "updatedAt": "2026-12-07T12:51:03.928Z",
  "total": 155,
  "players": [
   {
@@ -31,12 +31,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 6141,
-   "ryo": 351248,
+   "xp": 6287,
+   "ryo": 351851,
    "clan": "Exiled Heavy Knight",
-   "wins": 164,
+   "wins": 165,
    "losses": 6,
-   "rating": 1464
+   "rating": 1465
   },
   {
    "rank": 4,
@@ -55,12 +55,12 @@
    "username": "kirrxyn",
    "avatar": "https://cdn.discordapp.com/avatars/530987173831507979/60bb27ce348ddc0b5f566e8d43938dae.png?size=128",
    "level": 16,
-   "xp": 1017,
-   "ryo": 45864,
+   "xp": 1023,
+   "ryo": 45880,
    "clan": null,
    "wins": 0,
-   "losses": 2,
-   "rating": 992
+   "losses": 3,
+   "rating": 990
   },
   {
    "rank": 6,
@@ -104,7 +104,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
    "level": 6,
    "xp": 139,
-   "ryo": 5100,
+   "ryo": 5140,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -140,7 +140,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/3235c782f4f5d759cc2fe0f97198a060.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1820,
+   "ryo": 1900,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -152,7 +152,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/2c92f5cb7cbb3f15a5bcafbbcf378761.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1670,
+   "ryo": 1770,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -633,12 +633,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 6141,
-   "ryo": 351248,
+   "xp": 6287,
+   "ryo": 351851,
    "clan": "Exiled Heavy Knight",
-   "wins": 164,
+   "wins": 165,
    "losses": 6,
-   "rating": 1464
+   "rating": 1465
   },
   {
    "rank": 4,
@@ -669,12 +669,12 @@
    "username": "kirrxyn",
    "avatar": "https://cdn.discordapp.com/avatars/530987173831507979/60bb27ce348ddc0b5f566e8d43938dae.png?size=128",
    "level": 16,
-   "xp": 1017,
-   "ryo": 45864,
+   "xp": 1023,
+   "ryo": 45880,
    "clan": null,
    "wins": 0,
-   "losses": 2,
-   "rating": 992
+   "losses": 3,
+   "rating": 990
   },
   {
    "rank": 7,
@@ -766,7 +766,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
    "level": 6,
    "xp": 139,
-   "ryo": 5100,
+   "ryo": 5140,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -850,7 +850,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/3235c782f4f5d759cc2fe0f97198a060.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1820,
+   "ryo": 1900,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -858,6 +858,18 @@
   },
   {
    "rank": 22,
+   "username": "be0mgyustoess",
+   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/2c92f5cb7cbb3f15a5bcafbbcf378761.png?size=128",
+   "level": 3,
+   "xp": 80,
+   "ryo": 1770,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 23,
    "username": "fallen.deity",
    "avatar": "https://cdn.discordapp.com/avatars/1294016338620186807/e664447b55afe51176396f663cfc5308.png?size=128",
    "level": 1,
@@ -867,18 +879,6 @@
    "wins": 0,
    "losses": 5,
    "rating": 970
-  },
-  {
-   "rank": 23,
-   "username": "be0mgyustoess",
-   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/2c92f5cb7cbb3f15a5bcafbbcf378761.png?size=128",
-   "level": 3,
-   "xp": 80,
-   "ryo": 1670,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 24,
@@ -1090,7 +1090,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/d10cc2e6e1486bdf0f1dbfa5470f1e25.png?size=128",
    "level": 1,
    "xp": 0,
-   "ryo": 370,
+   "ryo": 400,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1223,12 +1223,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 6141,
-   "ryo": 351248,
+   "xp": 6287,
+   "ryo": 351851,
    "clan": "Exiled Heavy Knight",
-   "wins": 164,
+   "wins": 165,
    "losses": 6,
-   "rating": 1464
+   "rating": 1465
   },
   {
    "rank": 3,
