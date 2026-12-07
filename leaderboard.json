@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-07T19:51:03.055Z",
- "total": 157,
+ "updatedAt": "2026-12-07T20:51:03.122Z",
+ "total": 159,
  "players": [
   {
    "rank": 1,
@@ -1038,6 +1038,18 @@
   },
   {
    "rank": 37,
+   "username": "kakashi_hatake___team7",
+   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/d10cc2e6e1486bdf0f1dbfa5470f1e25.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 460,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 38,
    "username": "nothing0434",
    "avatar": "https://cdn.discordapp.com/avatars/956826995340222536/bfc7bb2dab7f5f357ec2641f440850f1.png?size=128",
    "level": 1,
@@ -1049,7 +1061,7 @@
    "rating": 965
   },
   {
-   "rank": 38,
+   "rank": 39,
    "username": "azik_zvx",
    "avatar": "https://cdn.discordapp.com/avatars/766880894153392159/92031b68ebcca95bcc60152260ec37b0.png?size=128",
    "level": 1,
@@ -1061,7 +1073,7 @@
    "rating": 965
   },
   {
-   "rank": 39,
+   "rank": 40,
    "username": "yc_84",
    "avatar": "https://cdn.discordapp.com/avatars/862537041400299530/a8e250433fbc5410350fa1d7eca9c1a3.png?size=128",
    "level": 1,
@@ -1073,7 +1085,7 @@
    "rating": 940
   },
   {
-   "rank": 40,
+   "rank": 41,
    "username": "tlu2",
    "avatar": "https://cdn.discordapp.com/avatars/398833395062538250/694d46d5d402578aff7c6d780a245ace.png?size=128",
    "level": 1,
@@ -1083,18 +1095,6 @@
    "wins": 0,
    "losses": 10,
    "rating": 946
-  },
-  {
-   "rank": 41,
-   "username": "kakashi_hatake___team7",
-   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/d10cc2e6e1486bdf0f1dbfa5470f1e25.png?size=128",
-   "level": 1,
-   "xp": 0,
-   "ryo": 410,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 42,
