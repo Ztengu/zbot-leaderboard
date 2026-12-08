@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T16:51:03.297Z",
+ "updatedAt": "2026-12-08T17:51:03.482Z",
  "total": 165,
  "players": [
   {
@@ -68,7 +68,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8cde5b2450eafea5a0566a84cb93e0f7.png?size=128",
    "level": 9,
    "xp": 235,
-   "ryo": 7710,
+   "ryo": 7850,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -164,7 +164,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/2c92f5cb7cbb3f15a5bcafbbcf378761.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1930,
+   "ryo": 1990,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -730,7 +730,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8cde5b2450eafea5a0566a84cb93e0f7.png?size=128",
    "level": 9,
    "xp": 235,
-   "ryo": 7710,
+   "ryo": 7850,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -846,6 +846,18 @@
   },
   {
    "rank": 21,
+   "username": "be0mgyustoess",
+   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/2c92f5cb7cbb3f15a5bcafbbcf378761.png?size=128",
+   "level": 3,
+   "xp": 80,
+   "ryo": 1990,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 22,
    "username": "iblamesin.",
    "avatar": "https://cdn.discordapp.com/avatars/927891338844856351/9c437b32fb173f5e8698a3c639ea9188.png?size=128",
    "level": 1,
@@ -855,18 +867,6 @@
    "wins": 0,
    "losses": 1,
    "rating": 992
-  },
-  {
-   "rank": 22,
-   "username": "be0mgyustoess",
-   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/2c92f5cb7cbb3f15a5bcafbbcf378761.png?size=128",
-   "level": 3,
-   "xp": 80,
-   "ryo": 1930,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 23,
@@ -1122,6 +1122,18 @@
   },
   {
    "rank": 44,
+   "username": "mr_discovery",
+   "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 410,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 45,
    "username": "rainbow04747",
    "avatar": "https://cdn.discordapp.com/avatars/1497976057817595906/d4635a9d2b0909d2e412b362dc0f6a28.png?size=128",
    "level": 1,
@@ -1133,7 +1145,7 @@
    "rating": 1000
   },
   {
-   "rank": 45,
+   "rank": 46,
    "username": "coyi0085",
    "avatar": "https://cdn.discordapp.com/avatars/1533370487646846998/dd508a633cb87e2c80df047d2eeb3ec3.png?size=128",
    "level": 1,
@@ -1143,18 +1155,6 @@
    "wins": 0,
    "losses": 15,
    "rating": 906
-  },
-  {
-   "rank": 46,
-   "username": "mr_discovery",
-   "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
-   "level": 1,
-   "xp": 0,
-   "ryo": 360,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 47,
