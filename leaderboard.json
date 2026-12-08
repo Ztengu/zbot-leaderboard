@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08T00:51:03.119Z",
- "total": 163,
+ "updatedAt": "2026-12-08T01:51:03.139Z",
+ "total": 164,
  "players": [
   {
    "rank": 1,
@@ -8,7 +8,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 131524,
-   "ryo": 11940845,
+   "ryo": 11940855,
    "clan": "The Tank Crew",
    "wins": 168,
    "losses": 0,
@@ -101,7 +101,7 @@
   {
    "rank": 9,
    "username": "dr.x_7uun4",
-   "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8cde5b2450eafea5a0566a84cb93e0f7.png?size=128",
    "level": 6,
    "xp": 139,
    "ryo": 5220,
@@ -137,7 +137,7 @@
   {
    "rank": 12,
    "username": "ktz.5",
-   "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/3235c782f4f5d759cc2fe0f97198a060.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/d89043ed4c08f282a55dba0e2a17427e.png?size=128",
    "level": 3,
    "xp": 80,
    "ryo": 1920,
@@ -610,7 +610,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 131524,
-   "ryo": 11940845,
+   "ryo": 11940855,
    "clan": "The Tank Crew",
    "wins": 168,
    "losses": 0,
@@ -763,7 +763,7 @@
   {
    "rank": 14,
    "username": "dr.x_7uun4",
-   "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8e780667514eb3a74d6dd3d1497de1fe.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/8cde5b2450eafea5a0566a84cb93e0f7.png?size=128",
    "level": 6,
    "xp": 139,
    "ryo": 5220,
@@ -847,7 +847,7 @@
   {
    "rank": 21,
    "username": "ktz.5",
-   "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/3235c782f4f5d759cc2fe0f97198a060.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/d89043ed4c08f282a55dba0e2a17427e.png?size=128",
    "level": 3,
    "xp": 80,
    "ryo": 1920,
@@ -1212,7 +1212,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 131524,
-   "ryo": 11940845,
+   "ryo": 11940855,
    "clan": "The Tank Crew",
    "wins": 168,
    "losses": 0,
