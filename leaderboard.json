@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T22:51:03.424Z",
+ "updatedAt": "2026-12-08T23:51:03.406Z",
  "total": 167,
  "players": [
   {
@@ -200,7 +200,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/0643ef75341668693f55a6ae7b718bd4.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1460,
+   "ryo": 1470,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -212,7 +212,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1073157170213945424/1fc5508c77df2e8d5030d4a9d0ecd11b.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1880,
+   "ryo": 1940,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -886,7 +886,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1073157170213945424/1fc5508c77df2e8d5030d4a9d0ecd11b.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1880,
+   "ryo": 1940,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -934,7 +934,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/0643ef75341668693f55a6ae7b718bd4.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1460,
+   "ryo": 1470,
    "clan": null,
    "wins": 0,
    "losses": 0,
