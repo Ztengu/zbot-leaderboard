@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T03:51:03.135Z",
+ "updatedAt": "2026-12-08T04:51:03.085Z",
  "total": 164,
  "players": [
   {
@@ -188,7 +188,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1033554553594974279/1b9b764ed4d5e2559e019a59c84e492e.png?size=128",
    "level": 2,
    "xp": 18,
-   "ryo": 768,
+   "ryo": 788,
    "clan": null,
    "wins": 0,
    "losses": 3,
@@ -224,7 +224,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/388202657069662209/9776c75c9fb6ec6c621f43dfc9cf344f.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 770,
+   "ryo": 780,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -966,27 +966,27 @@
   },
   {
    "rank": 31,
-   "username": "_zeno_69",
-   "avatar": "https://cdn.discordapp.com/avatars/388202657069662209/9776c75c9fb6ec6c621f43dfc9cf344f.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 770,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
-  },
-  {
-   "rank": 32,
    "username": ".nextar",
    "avatar": "https://cdn.discordapp.com/avatars/1033554553594974279/1b9b764ed4d5e2559e019a59c84e492e.png?size=128",
    "level": 2,
    "xp": 18,
-   "ryo": 768,
+   "ryo": 788,
    "clan": null,
    "wins": 0,
    "losses": 3,
    "rating": 982
+  },
+  {
+   "rank": 32,
+   "username": "_zeno_69",
+   "avatar": "https://cdn.discordapp.com/avatars/388202657069662209/9776c75c9fb6ec6c621f43dfc9cf344f.png?size=128",
+   "level": 2,
+   "xp": 0,
+   "ryo": 780,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
   },
   {
    "rank": 33,
