@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-08T19:51:03.409Z",
- "total": 165,
+ "updatedAt": "2026-12-08T20:51:03.408Z",
+ "total": 166,
  "players": [
   {
    "rank": 1,
@@ -260,7 +260,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 950,
+   "ryo": 1060,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -954,6 +954,18 @@
   },
   {
    "rank": 30,
+   "username": "mr_discovery",
+   "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
+   "level": 2,
+   "xp": 0,
+   "ryo": 1060,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 31,
    "username": "ryomen_sukuna_27",
    "avatar": "https://cdn.discordapp.com/avatars/1419708600821219358/413adcd71a1325d23fa982a5ee7e4d9f.png?size=128",
    "level": 1,
@@ -965,24 +977,12 @@
    "rating": 1000
   },
   {
-   "rank": 31,
+   "rank": 32,
    "username": "snaccco",
    "avatar": "https://cdn.discordapp.com/avatars/529749356870631425/cf1cd019d1027f158687e81006b73cab.png?size=128",
    "level": 2,
    "xp": 65,
    "ryo": 1000,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
-  },
-  {
-   "rank": 32,
-   "username": "mr_discovery",
-   "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 950,
    "clan": null,
    "wins": 0,
    "losses": 0,
