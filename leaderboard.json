@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T03:51:03.415Z",
+ "updatedAt": "2026-12-09T04:51:03.453Z",
  "total": 167,
  "players": [
   {
@@ -32,7 +32,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
    "xp": 6287,
-   "ryo": 354391,
+   "ryo": 356891,
    "clan": "Exiled Heavy Knight",
    "wins": 165,
    "losses": 6,
@@ -68,7 +68,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/d77de5ad62ab5a85d001fb6dfb8c51a0.png?size=128",
    "level": 9,
    "xp": 235,
-   "ryo": 8700,
+   "ryo": 8730,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -634,7 +634,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
    "xp": 6287,
-   "ryo": 354391,
+   "ryo": 356891,
    "clan": "Exiled Heavy Knight",
    "wins": 165,
    "losses": 6,
@@ -730,7 +730,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/d77de5ad62ab5a85d001fb6dfb8c51a0.png?size=128",
    "level": 9,
    "xp": 235,
-   "ryo": 8700,
+   "ryo": 8730,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1194,15 +1194,15 @@
   },
   {
    "rank": 50,
-   "username": "jmsterr",
-   "avatar": "https://cdn.discordapp.com/avatars/1394663126510600334/4b76044ddfbaa773281885bab3b364bb.png?size=128",
+   "username": "piggy_pie17",
+   "avatar": "https://cdn.discordapp.com/avatars/1416578525925867560/8a791c2ece7e2050e9c7ac0891a703ba.png?size=128",
    "level": 1,
-   "xp": 18,
-   "ryo": 298,
+   "xp": 0,
+   "ryo": 310,
    "clan": null,
    "wins": 0,
-   "losses": 3,
-   "rating": 983
+   "losses": 0,
+   "rating": 1000
   }
  ],
  "pvp": [
@@ -1224,7 +1224,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
    "xp": 6287,
-   "ryo": 354391,
+   "ryo": 356891,
    "clan": "Exiled Heavy Knight",
    "wins": 165,
    "losses": 6,
