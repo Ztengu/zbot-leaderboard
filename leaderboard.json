@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T17:51:03.437Z",
+ "updatedAt": "2026-12-09T20:51:03.431Z",
  "total": 169,
  "players": [
   {
@@ -65,7 +65,7 @@
   {
    "rank": 6,
    "username": "dr.x_7uun4",
-   "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/d77de5ad62ab5a85d001fb6dfb8c51a0.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/42651bd6e72d91fd4a7bfc58e33ed7b8.png?size=128",
    "level": 9,
    "xp": 385,
    "ryo": 9200,
@@ -113,7 +113,7 @@
   {
    "rank": 10,
    "username": "ktz.5",
-   "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/d89043ed4c08f282a55dba0e2a17427e.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/bd3e3d55194281e0cb17756c04b04fb8.png?size=128",
    "level": 6,
    "xp": 57,
    "ryo": 3720,
@@ -125,7 +125,7 @@
   {
    "rank": 11,
    "username": "be0mgyustoess",
-   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/2c92f5cb7cbb3f15a5bcafbbcf378761.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/f28627517f67712b1fc4e1fcc6ddc4fa.png?size=128",
    "level": 6,
    "xp": 57,
    "ryo": 3790,
@@ -727,7 +727,7 @@
   {
    "rank": 11,
    "username": "dr.x_7uun4",
-   "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/d77de5ad62ab5a85d001fb6dfb8c51a0.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/42651bd6e72d91fd4a7bfc58e33ed7b8.png?size=128",
    "level": 9,
    "xp": 385,
    "ryo": 9200,
@@ -787,7 +787,7 @@
   {
    "rank": 16,
    "username": "be0mgyustoess",
-   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/2c92f5cb7cbb3f15a5bcafbbcf378761.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1250784377525239921/f28627517f67712b1fc4e1fcc6ddc4fa.png?size=128",
    "level": 6,
    "xp": 57,
    "ryo": 3790,
@@ -799,7 +799,7 @@
   {
    "rank": 17,
    "username": "ktz.5",
-   "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/d89043ed4c08f282a55dba0e2a17427e.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/bd3e3d55194281e0cb17756c04b04fb8.png?size=128",
    "level": 6,
    "xp": 57,
    "ryo": 3720,
