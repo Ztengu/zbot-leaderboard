@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T12:51:03.449Z",
+ "updatedAt": "2026-12-09T13:51:03.512Z",
  "total": 168,
  "players": [
   {
@@ -68,7 +68,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/d77de5ad62ab5a85d001fb6dfb8c51a0.png?size=128",
    "level": 9,
    "xp": 235,
-   "ryo": 8820,
+   "ryo": 8860,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -116,7 +116,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/d89043ed4c08f282a55dba0e2a17427e.png?size=128",
    "level": 6,
    "xp": 57,
-   "ryo": 3700,
+   "ryo": 3710,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -209,7 +209,7 @@
   {
    "rank": 18,
    "username": "ethansmh.",
-   "avatar": "https://cdn.discordapp.com/avatars/1073157170213945424/1fc5508c77df2e8d5030d4a9d0ecd11b.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1073157170213945424/fa405e9b602160650369b8a9ed464d42.png?size=128",
    "level": 3,
    "xp": 80,
    "ryo": 2520,
@@ -730,7 +730,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/d77de5ad62ab5a85d001fb6dfb8c51a0.png?size=128",
    "level": 9,
    "xp": 235,
-   "ryo": 8820,
+   "ryo": 8860,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -802,7 +802,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/d89043ed4c08f282a55dba0e2a17427e.png?size=128",
    "level": 6,
    "xp": 57,
-   "ryo": 3700,
+   "ryo": 3710,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -847,7 +847,7 @@
   {
    "rank": 21,
    "username": "ethansmh.",
-   "avatar": "https://cdn.discordapp.com/avatars/1073157170213945424/1fc5508c77df2e8d5030d4a9d0ecd11b.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1073157170213945424/fa405e9b602160650369b8a9ed464d42.png?size=128",
    "level": 3,
    "xp": 80,
    "ryo": 2520,
