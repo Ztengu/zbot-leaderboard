@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T14:51:03.537Z",
+ "updatedAt": "2026-12-09T15:51:03.505Z",
  "total": 168,
  "players": [
   {
@@ -67,8 +67,8 @@
    "username": "dr.x_7uun4",
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/d77de5ad62ab5a85d001fb6dfb8c51a0.png?size=128",
    "level": 9,
-   "xp": 235,
-   "ryo": 8860,
+   "xp": 385,
+   "ryo": 9200,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -116,7 +116,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/d89043ed4c08f282a55dba0e2a17427e.png?size=128",
    "level": 6,
    "xp": 57,
-   "ryo": 3710,
+   "ryo": 3720,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -729,8 +729,8 @@
    "username": "dr.x_7uun4",
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/d77de5ad62ab5a85d001fb6dfb8c51a0.png?size=128",
    "level": 9,
-   "xp": 235,
-   "ryo": 8860,
+   "xp": 385,
+   "ryo": 9200,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -802,7 +802,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/d89043ed4c08f282a55dba0e2a17427e.png?size=128",
    "level": 6,
    "xp": 57,
-   "ryo": 3710,
+   "ryo": 3720,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1182,6 +1182,18 @@
   },
   {
    "rank": 49,
+   "username": "piggy_pie17",
+   "avatar": "https://cdn.discordapp.com/avatars/1416578525925867560/8a791c2ece7e2050e9c7ac0891a703ba.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 330,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 50,
    "username": "rengoku083246",
    "avatar": "https://cdn.discordapp.com/avatars/1533052297775550607/0f49d873c8f5c135bd6f639ce4182f0d.png?size=128",
    "level": 1,
@@ -1191,18 +1203,6 @@
    "wins": 0,
    "losses": 11,
    "rating": 947
-  },
-  {
-   "rank": 50,
-   "username": "piggy_pie17",
-   "avatar": "https://cdn.discordapp.com/avatars/1416578525925867560/8a791c2ece7e2050e9c7ac0891a703ba.png?size=128",
-   "level": 1,
-   "xp": 0,
-   "ryo": 320,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   }
  ],
  "pvp": [
