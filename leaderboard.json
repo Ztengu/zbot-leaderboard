@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-10T03:51:03.571Z",
- "total": 170,
+ "updatedAt": "2026-12-10T04:51:03.542Z",
+ "total": 173,
  "players": [
   {
    "rank": 1,
@@ -200,7 +200,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/542e99f721655f7eb21ffe7cca1df7b3.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1510,
+   "ryo": 1660,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -918,11 +918,11 @@
   },
   {
    "rank": 27,
-   "username": "mr_discovery",
-   "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
+   "username": "kakashi_hatake___team7",
+   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/542e99f721655f7eb21ffe7cca1df7b3.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1620,
+   "ryo": 1660,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -930,11 +930,11 @@
   },
   {
    "rank": 28,
-   "username": "kakashi_hatake___team7",
-   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/542e99f721655f7eb21ffe7cca1df7b3.png?size=128",
+   "username": "mr_discovery",
+   "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1510,
+   "ryo": 1620,
    "clan": null,
    "wins": 0,
    "losses": 0,
