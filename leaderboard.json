@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T22:51:03.565Z",
+ "updatedAt": "2026-12-10T23:51:03.653Z",
  "total": 177,
  "players": [
   {
@@ -200,7 +200,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/542e99f721655f7eb21ffe7cca1df7b3.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 2050,
+   "ryo": 2060,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -308,7 +308,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1545811547803222037/7b8e1a49e5516fb2c3e9e4de10d63ff1.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 750,
+   "ryo": 780,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -874,7 +874,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/542e99f721655f7eb21ffe7cca1df7b3.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 2050,
+   "ryo": 2060,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1050,6 +1050,18 @@
   },
   {
    "rank": 38,
+   "username": "im_fushiguro_megumi",
+   "avatar": "https://cdn.discordapp.com/avatars/1545811547803222037/7b8e1a49e5516fb2c3e9e4de10d63ff1.png?size=128",
+   "level": 2,
+   "xp": 0,
+   "ryo": 780,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 39,
    "username": "rnlartix74_ytb_03308",
    "avatar": "https://cdn.discordapp.com/avatars/1456780321029881878/3e8ef8dbde8163e812eb6dcb9d65318f.png?size=128",
    "level": 2,
@@ -1061,21 +1073,9 @@
    "rating": 996
   },
   {
-   "rank": 39,
+   "rank": 40,
    "username": "nariyah008",
    "avatar": "https://cdn.discordapp.com/avatars/1551201005369298969/8cc3370119228ca9cf29d5f04282a23a.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 750,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
-  },
-  {
-   "rank": 40,
-   "username": "im_fushiguro_megumi",
-   "avatar": "https://cdn.discordapp.com/avatars/1545811547803222037/7b8e1a49e5516fb2c3e9e4de10d63ff1.png?size=128",
    "level": 2,
    "xp": 0,
    "ryo": 750,
