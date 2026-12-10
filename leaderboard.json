@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T07:51:03.507Z",
+ "updatedAt": "2026-12-10T08:51:03.620Z",
  "total": 174,
  "players": [
   {
@@ -19,12 +19,12 @@
    "username": "sharkonxyz_",
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 27,
-   "xp": 764,
-   "ryo": 680980,
+   "xp": 886,
+   "ryo": 681591,
    "clan": "Shark Enforcers Alpha",
-   "wins": 103,
+   "wins": 104,
    "losses": 11,
-   "rating": 1399
+   "rating": 1401
   },
   {
    "rank": 3,
@@ -68,7 +68,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/42651bd6e72d91fd4a7bfc58e33ed7b8.png?size=128",
    "level": 9,
    "xp": 385,
-   "ryo": 9200,
+   "ryo": 9210,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -621,12 +621,12 @@
    "username": "sharkonxyz_",
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 27,
-   "xp": 764,
-   "ryo": 680980,
+   "xp": 886,
+   "ryo": 681591,
    "clan": "Shark Enforcers Alpha",
-   "wins": 103,
+   "wins": 104,
    "losses": 11,
-   "rating": 1399
+   "rating": 1401
   },
   {
    "rank": 3,
@@ -730,7 +730,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/42651bd6e72d91fd4a7bfc58e33ed7b8.png?size=128",
    "level": 9,
    "xp": 385,
-   "ryo": 9200,
+   "ryo": 9210,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1235,12 +1235,12 @@
    "username": "sharkonxyz_",
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 27,
-   "xp": 764,
-   "ryo": 680980,
+   "xp": 886,
+   "ryo": 681591,
    "clan": "Shark Enforcers Alpha",
-   "wins": 103,
+   "wins": 104,
    "losses": 11,
-   "rating": 1399
+   "rating": 1401
   },
   {
    "rank": 4,
