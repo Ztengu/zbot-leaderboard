@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T05:51:03.659Z",
+ "updatedAt": "2026-12-10T06:51:03.542Z",
  "total": 174,
  "players": [
   {
@@ -200,7 +200,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/542e99f721655f7eb21ffe7cca1df7b3.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1940,
+   "ryo": 2020,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -212,7 +212,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1073157170213945424/fa405e9b602160650369b8a9ed464d42.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 2550,
+   "ryo": 2570,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -296,7 +296,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1317667525961584670/084435e2eb39f198cf9a25e0566acf0b.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 720,
+   "ryo": 800,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -834,6 +834,18 @@
   },
   {
    "rank": 20,
+   "username": "ethansmh.",
+   "avatar": "https://cdn.discordapp.com/avatars/1073157170213945424/fa405e9b602160650369b8a9ed464d42.png?size=128",
+   "level": 3,
+   "xp": 80,
+   "ryo": 2570,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 21,
    "username": "lukadoncic8651",
    "avatar": "https://cdn.discordapp.com/avatars/686692109754957835/692d067c9178f040d161b01dc0053fe2.png?size=128",
    "level": 1,
@@ -843,18 +855,6 @@
    "wins": 0,
    "losses": 7,
    "rating": 962
-  },
-  {
-   "rank": 21,
-   "username": "ethansmh.",
-   "avatar": "https://cdn.discordapp.com/avatars/1073157170213945424/fa405e9b602160650369b8a9ed464d42.png?size=128",
-   "level": 3,
-   "xp": 80,
-   "ryo": 2550,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 22,
@@ -870,6 +870,18 @@
   },
   {
    "rank": 23,
+   "username": "kakashi_hatake___team7",
+   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/542e99f721655f7eb21ffe7cca1df7b3.png?size=128",
+   "level": 3,
+   "xp": 80,
+   "ryo": 2020,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 24,
    "username": "iblamesin.",
    "avatar": "https://cdn.discordapp.com/avatars/927891338844856351/9c437b32fb173f5e8698a3c639ea9188.png?size=128",
    "level": 1,
@@ -881,23 +893,11 @@
    "rating": 992
   },
   {
-   "rank": 24,
+   "rank": 25,
    "username": "rainbow04747",
    "avatar": "https://cdn.discordapp.com/avatars/1497976057817595906/d4635a9d2b0909d2e412b362dc0f6a28.png?size=128",
    "level": 6,
    "xp": 7,
-   "ryo": 1940,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
-  },
-  {
-   "rank": 25,
-   "username": "kakashi_hatake___team7",
-   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/542e99f721655f7eb21ffe7cca1df7b3.png?size=128",
-   "level": 3,
-   "xp": 80,
    "ryo": 1940,
    "clan": null,
    "wins": 0,
@@ -1038,6 +1038,18 @@
   },
   {
    "rank": 37,
+   "username": "kenko0339",
+   "avatar": "https://cdn.discordapp.com/avatars/1317667525961584670/084435e2eb39f198cf9a25e0566acf0b.png?size=128",
+   "level": 2,
+   "xp": 0,
+   "ryo": 800,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 38,
    "username": "rnlartix74_ytb_03308",
    "avatar": "https://cdn.discordapp.com/avatars/1456780321029881878/3e8ef8dbde8163e812eb6dcb9d65318f.png?size=128",
    "level": 2,
@@ -1049,24 +1061,12 @@
    "rating": 996
   },
   {
-   "rank": 38,
+   "rank": 39,
    "username": "nariyah008",
    "avatar": "https://cdn.discordapp.com/avatars/1551201005369298969/8cc3370119228ca9cf29d5f04282a23a.png?size=128",
    "level": 2,
    "xp": 0,
    "ryo": 750,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
-  },
-  {
-   "rank": 39,
-   "username": "kenko0339",
-   "avatar": "https://cdn.discordapp.com/avatars/1317667525961584670/084435e2eb39f198cf9a25e0566acf0b.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 720,
    "clan": null,
    "wins": 0,
    "losses": 0,
