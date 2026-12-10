@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-10T16:51:03.700Z",
- "total": 176,
+ "updatedAt": "2026-12-10T17:51:03.694Z",
+ "total": 177,
  "players": [
   {
    "rank": 1,
@@ -68,7 +68,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/42651bd6e72d91fd4a7bfc58e33ed7b8.png?size=128",
    "level": 9,
    "xp": 385,
-   "ryo": 9220,
+   "ryo": 9230,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -116,7 +116,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/bd3e3d55194281e0cb17756c04b04fb8.png?size=128",
    "level": 6,
    "xp": 57,
-   "ryo": 3760,
+   "ryo": 3770,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -730,7 +730,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/42651bd6e72d91fd4a7bfc58e33ed7b8.png?size=128",
    "level": 9,
    "xp": 385,
-   "ryo": 9220,
+   "ryo": 9230,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -802,7 +802,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1532863073507868806/bd3e3d55194281e0cb17756c04b04fb8.png?size=128",
    "level": 6,
    "xp": 57,
-   "ryo": 3760,
+   "ryo": 3770,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1146,6 +1146,18 @@
   },
   {
    "rank": 46,
+   "username": "piggy_pie17",
+   "avatar": "https://cdn.discordapp.com/avatars/1416578525925867560/bf2d6215a289be9a249d060a29255d5b.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 430,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 47,
    "username": "yc_84",
    "avatar": "https://cdn.discordapp.com/avatars/862537041400299530/a8e250433fbc5410350fa1d7eca9c1a3.png?size=128",
    "level": 1,
@@ -1157,7 +1169,7 @@
    "rating": 940
   },
   {
-   "rank": 47,
+   "rank": 48,
    "username": "tlu2",
    "avatar": "https://cdn.discordapp.com/avatars/398833395062538250/694d46d5d402578aff7c6d780a245ace.png?size=128",
    "level": 1,
@@ -1169,7 +1181,7 @@
    "rating": 946
   },
   {
-   "rank": 48,
+   "rank": 49,
    "username": "coyi0085",
    "avatar": "https://cdn.discordapp.com/avatars/1533370487646846998/dd508a633cb87e2c80df047d2eeb3ec3.png?size=128",
    "level": 1,
@@ -1181,7 +1193,7 @@
    "rating": 906
   },
   {
-   "rank": 49,
+   "rank": 50,
    "username": "jarrybir2",
    "avatar": "https://cdn.discordapp.com/avatars/792142694511280189/cb5bd1ce764b8d7093167e4dc00ca8dc.png?size=128",
    "level": 1,
@@ -1191,18 +1203,6 @@
    "wins": 0,
    "losses": 0,
    "rating": 1000
-  },
-  {
-   "rank": 50,
-   "username": "picu0277",
-   "avatar": "https://cdn.discordapp.com/avatars/1533338644985679886/48cd2a8662d1730fbe3344e0a8d359e0.png?size=128",
-   "level": 1,
-   "xp": 86,
-   "ryo": 331,
-   "clan": null,
-   "wins": 0,
-   "losses": 13,
-   "rating": 923
   }
  ],
  "pvp": [
