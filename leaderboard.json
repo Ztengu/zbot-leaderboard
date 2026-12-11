@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T16:51:03.727Z",
+ "updatedAt": "2026-12-11T18:51:03.776Z",
  "total": 177,
  "players": [
   {
@@ -200,7 +200,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/542e99f721655f7eb21ffe7cca1df7b3.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 2060,
+   "ryo": 2240,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -320,7 +320,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1545811547803222037/7b8e1a49e5516fb2c3e9e4de10d63ff1.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 780,
+   "ryo": 920,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -874,7 +874,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/542e99f721655f7eb21ffe7cca1df7b3.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 2060,
+   "ryo": 2240,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1014,6 +1014,18 @@
   },
   {
    "rank": 35,
+   "username": "im_fushiguro_megumi",
+   "avatar": "https://cdn.discordapp.com/avatars/1545811547803222037/7b8e1a49e5516fb2c3e9e4de10d63ff1.png?size=128",
+   "level": 2,
+   "xp": 0,
+   "ryo": 920,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 36,
    "username": "kenko0339",
    "avatar": "https://cdn.discordapp.com/avatars/1317667525961584670/084435e2eb39f198cf9a25e0566acf0b.png?size=128",
    "level": 2,
@@ -1025,7 +1037,7 @@
    "rating": 1000
   },
   {
-   "rank": 36,
+   "rank": 37,
    "username": "aljohnultrakill1234",
    "avatar": "https://cdn.discordapp.com/avatars/1358431217006936084/fcb3465a57d8b9821f0cc32ce913b080.png?size=128",
    "level": 2,
@@ -1037,7 +1049,7 @@
    "rating": 1000
   },
   {
-   "rank": 37,
+   "rank": 38,
    "username": ".nextar",
    "avatar": "https://cdn.discordapp.com/avatars/1033554553594974279/1b9b764ed4d5e2559e019a59c84e492e.png?size=128",
    "level": 2,
@@ -1049,7 +1061,7 @@
    "rating": 982
   },
   {
-   "rank": 38,
+   "rank": 39,
    "username": "lchinoses",
    "avatar": "https://cdn.discordapp.com/avatars/585698605462192149/9bcf0cfbd25ed09f94ac6efe898e3fa9.png?size=128",
    "level": 1,
@@ -1059,18 +1071,6 @@
    "wins": 0,
    "losses": 5,
    "rating": 960
-  },
-  {
-   "rank": 39,
-   "username": "im_fushiguro_megumi",
-   "avatar": "https://cdn.discordapp.com/avatars/1545811547803222037/7b8e1a49e5516fb2c3e9e4de10d63ff1.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 780,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 40,
@@ -1182,6 +1182,18 @@
   },
   {
    "rank": 49,
+   "username": "galaxygod5846",
+   "avatar": "https://cdn.discordapp.com/avatars/723263735313072189/64d875315f20084d2c4ff1d871475e09.png?size=128",
+   "level": 1,
+   "xp": 0,
+   "ryo": 380,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 50,
    "username": "coyi0085",
    "avatar": "https://cdn.discordapp.com/avatars/1533370487646846998/dd508a633cb87e2c80df047d2eeb3ec3.png?size=128",
    "level": 1,
@@ -1191,18 +1203,6 @@
    "wins": 0,
    "losses": 15,
    "rating": 906
-  },
-  {
-   "rank": 50,
-   "username": "jarrybir2",
-   "avatar": "https://cdn.discordapp.com/avatars/792142694511280189/cb5bd1ce764b8d7093167e4dc00ca8dc.png?size=128",
-   "level": 1,
-   "xp": 0,
-   "ryo": 360,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   }
  ],
  "pvp": [
