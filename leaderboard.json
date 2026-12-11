@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T13:51:03.680Z",
+ "updatedAt": "2026-12-11T14:51:03.712Z",
  "total": 177,
  "players": [
   {
@@ -176,7 +176,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1870,
+   "ryo": 2000,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -882,6 +882,18 @@
   },
   {
    "rank": 24,
+   "username": "mr_discovery",
+   "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
+   "level": 3,
+   "xp": 80,
+   "ryo": 2000,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 25,
    "username": "iblamesin.",
    "avatar": "https://cdn.discordapp.com/avatars/927891338844856351/9c437b32fb173f5e8698a3c639ea9188.png?size=128",
    "level": 1,
@@ -893,24 +905,12 @@
    "rating": 992
   },
   {
-   "rank": 25,
+   "rank": 26,
    "username": "rainbow04747",
    "avatar": "https://cdn.discordapp.com/avatars/1497976057817595906/d4635a9d2b0909d2e412b362dc0f6a28.png?size=128",
    "level": 6,
    "xp": 7,
    "ryo": 1940,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
-  },
-  {
-   "rank": 26,
-   "username": "mr_discovery",
-   "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
-   "level": 3,
-   "xp": 80,
-   "ryo": 1870,
    "clan": null,
    "wins": 0,
    "losses": 0,
