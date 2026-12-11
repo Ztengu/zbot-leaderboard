@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T18:51:03.776Z",
+ "updatedAt": "2026-12-11T22:51:03.776Z",
  "total": 177,
  "players": [
   {
@@ -296,7 +296,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1416578525925867560/bf2d6215a289be9a249d060a29255d5b.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 960,
+   "ryo": 1060,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -966,6 +966,18 @@
   },
   {
    "rank": 31,
+   "username": "piggy_pie17",
+   "avatar": "https://cdn.discordapp.com/avatars/1416578525925867560/bf2d6215a289be9a249d060a29255d5b.png?size=128",
+   "level": 2,
+   "xp": 0,
+   "ryo": 1060,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 32,
    "username": "ryomen_sukuna_27",
    "avatar": "https://cdn.discordapp.com/avatars/1419708600821219358/4f3b891f61d0eafe87604bcef4e52912.png?size=128",
    "level": 1,
@@ -977,24 +989,12 @@
    "rating": 1000
   },
   {
-   "rank": 32,
+   "rank": 33,
    "username": "snaccco",
    "avatar": "https://cdn.discordapp.com/avatars/529749356870631425/cf1cd019d1027f158687e81006b73cab.png?size=128",
    "level": 2,
    "xp": 65,
    "ryo": 1000,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
-  },
-  {
-   "rank": 33,
-   "username": "piggy_pie17",
-   "avatar": "https://cdn.discordapp.com/avatars/1416578525925867560/bf2d6215a289be9a249d060a29255d5b.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 960,
    "clan": null,
    "wins": 0,
    "losses": 0,
