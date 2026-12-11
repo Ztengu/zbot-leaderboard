@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T23:51:03.653Z",
+ "updatedAt": "2026-12-11T00:51:03.586Z",
  "total": 177,
  "players": [
   {
@@ -296,7 +296,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1317667525961584670/084435e2eb39f198cf9a25e0566acf0b.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 810,
+   "ryo": 840,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1002,6 +1002,18 @@
   },
   {
    "rank": 34,
+   "username": "kenko0339",
+   "avatar": "https://cdn.discordapp.com/avatars/1317667525961584670/084435e2eb39f198cf9a25e0566acf0b.png?size=128",
+   "level": 2,
+   "xp": 0,
+   "ryo": 840,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 35,
    "username": "aljohnultrakill1234",
    "avatar": "https://cdn.discordapp.com/avatars/1358431217006936084/fcb3465a57d8b9821f0cc32ce913b080.png?size=128",
    "level": 2,
@@ -1013,7 +1025,7 @@
    "rating": 1000
   },
   {
-   "rank": 35,
+   "rank": 36,
    "username": ".nextar",
    "avatar": "https://cdn.discordapp.com/avatars/1033554553594974279/1b9b764ed4d5e2559e019a59c84e492e.png?size=128",
    "level": 2,
@@ -1023,18 +1035,6 @@
    "wins": 0,
    "losses": 3,
    "rating": 982
-  },
-  {
-   "rank": 36,
-   "username": "kenko0339",
-   "avatar": "https://cdn.discordapp.com/avatars/1317667525961584670/084435e2eb39f198cf9a25e0566acf0b.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 810,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 37,
