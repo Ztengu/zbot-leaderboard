@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T07:35:16.939Z",
+ "updatedAt": "2026-12-12T08:34:12.145Z",
  "total": 177,
  "players": [
   {
@@ -20,7 +20,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 27,
    "xp": 886,
-   "ryo": 682961,
+   "ryo": 684381,
    "clan": "Shark Enforcers Alpha",
    "wins": 104,
    "losses": 11,
@@ -31,12 +31,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 6287,
-   "ryo": 359451,
+   "xp": 6445,
+   "ryo": 362572,
    "clan": "Exiled Heavy Knight",
-   "wins": 165,
+   "wins": 166,
    "losses": 6,
-   "rating": 1465
+   "rating": 1466
   },
   {
    "rank": 4,
@@ -151,7 +151,7 @@
    "username": "catio7",
    "avatar": "https://cdn.discordapp.com/avatars/1481030783312330855/7daeb33833db9d98a53dfc0f301f4078.png?size=128",
    "level": 5,
-   "xp": 130,
+   "xp": 152,
    "ryo": 11139,
    "clan": null,
    "wins": 1,
@@ -400,6 +400,18 @@
   },
   {
    "rank": 34,
+   "username": "_aarav.9_",
+   "avatar": "https://cdn.discordapp.com/avatars/1178264750698807327/e8fbce9f072fe659ed88f7e1a73bd7d8.png?size=128",
+   "level": 1,
+   "xp": 74,
+   "ryo": 191,
+   "clan": null,
+   "wins": 0,
+   "losses": 12,
+   "rating": 932
+  },
+  {
+   "rank": 35,
    "username": "dschubbaa",
    "avatar": "https://cdn.discordapp.com/avatars/1029989107025330186/e5c934a9e2026480edf2c4adc6fd532d.png?size=128",
    "level": 1,
@@ -411,7 +423,7 @@
    "rating": 923
   },
   {
-   "rank": 35,
+   "rank": 36,
    "username": "rengoku083246",
    "avatar": "https://cdn.discordapp.com/avatars/1533052297775550607/0f49d873c8f5c135bd6f639ce4182f0d.png?size=128",
    "level": 1,
@@ -423,7 +435,7 @@
    "rating": 947
   },
   {
-   "rank": 36,
+   "rank": 37,
    "username": "unknown_devil0993",
    "avatar": "https://cdn.discordapp.com/avatars/1120011423112765440/b70cac97953cbcebef982c1702b925ba.png?size=128",
    "level": 1,
@@ -435,7 +447,7 @@
    "rating": 919
   },
   {
-   "rank": 37,
+   "rank": 38,
    "username": "smolboi6539",
    "avatar": "https://cdn.discordapp.com/avatars/668769553861574659/ed9babc76fe8a388214fd99e596f637a.png?size=128",
    "level": 1,
@@ -447,7 +459,7 @@
    "rating": 935
   },
   {
-   "rank": 38,
+   "rank": 39,
    "username": "yc_84",
    "avatar": "https://cdn.discordapp.com/avatars/862537041400299530/a8e250433fbc5410350fa1d7eca9c1a3.png?size=128",
    "level": 1,
@@ -457,18 +469,6 @@
    "wins": 0,
    "losses": 11,
    "rating": 940
-  },
-  {
-   "rank": 39,
-   "username": "_aarav.9_",
-   "avatar": "https://cdn.discordapp.com/avatars/1178264750698807327/e8fbce9f072fe659ed88f7e1a73bd7d8.png?size=128",
-   "level": 1,
-   "xp": 68,
-   "ryo": 175,
-   "clan": null,
-   "wins": 0,
-   "losses": 11,
-   "rating": 933
   },
   {
    "rank": 40,
@@ -622,7 +622,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 27,
    "xp": 886,
-   "ryo": 682961,
+   "ryo": 684381,
    "clan": "Shark Enforcers Alpha",
    "wins": 104,
    "losses": 11,
@@ -633,12 +633,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 6287,
-   "ryo": 359451,
+   "xp": 6445,
+   "ryo": 362572,
    "clan": "Exiled Heavy Knight",
-   "wins": 165,
+   "wins": 166,
    "losses": 6,
-   "rating": 1465
+   "rating": 1466
   },
   {
    "rank": 4,
@@ -729,7 +729,7 @@
    "username": "catio7",
    "avatar": "https://cdn.discordapp.com/avatars/1481030783312330855/7daeb33833db9d98a53dfc0f301f4078.png?size=128",
    "level": 5,
-   "xp": 130,
+   "xp": 152,
    "ryo": 11139,
    "clan": null,
    "wins": 1,
@@ -1223,12 +1223,12 @@
    "username": "ruchelevis",
    "avatar": "https://cdn.discordapp.com/avatars/1552875805271400491/649cc9ecf95e38bb95b12e1b888e7f43.png?size=128",
    "level": 26,
-   "xp": 6287,
-   "ryo": 359451,
+   "xp": 6445,
+   "ryo": 362572,
    "clan": "Exiled Heavy Knight",
-   "wins": 165,
+   "wins": 166,
    "losses": 6,
-   "rating": 1465
+   "rating": 1466
   },
   {
    "rank": 3,
@@ -1236,7 +1236,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1358253421970587840/1b4c3f946df54f4b61e50c5d4a97b10a.png?size=128",
    "level": 27,
    "xp": 886,
-   "ryo": 682961,
+   "ryo": 684381,
    "clan": "Shark Enforcers Alpha",
    "wins": 104,
    "losses": 11,
@@ -1271,7 +1271,7 @@
    "username": "catio7",
    "avatar": "https://cdn.discordapp.com/avatars/1481030783312330855/7daeb33833db9d98a53dfc0f301f4078.png?size=128",
    "level": 5,
-   "xp": 130,
+   "xp": 152,
    "ryo": 11139,
    "clan": null,
    "wins": 1,
