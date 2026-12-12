@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T02:46:32.323Z",
+ "updatedAt": "2026-12-12T03:45:29.640Z",
  "total": 177,
  "players": [
   {
@@ -220,6 +220,18 @@
   },
   {
    "rank": 19,
+   "username": "piggy_pie17",
+   "avatar": "https://cdn.discordapp.com/avatars/1416578525925867560/bf2d6215a289be9a249d060a29255d5b.png?size=128",
+   "level": 3,
+   "xp": 80,
+   "ryo": 1460,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 20,
    "username": "im_fushiguro_megumi",
    "avatar": "https://cdn.discordapp.com/avatars/1545811547803222037/7b8e1a49e5516fb2c3e9e4de10d63ff1.png?size=128",
    "level": 3,
@@ -231,7 +243,7 @@
    "rating": 1000
   },
   {
-   "rank": 20,
+   "rank": 21,
    "username": "shisuiwdt",
    "avatar": "https://cdn.discordapp.com/avatars/927606661789675581/bf5edce635cbb976591975b585ad31b3.png?size=128",
    "level": 3,
@@ -243,7 +255,7 @@
    "rating": 984
   },
   {
-   "rank": 21,
+   "rank": 22,
    "username": "snaccco",
    "avatar": "https://cdn.discordapp.com/avatars/529749356870631425/cf1cd019d1027f158687e81006b73cab.png?size=128",
    "level": 2,
@@ -255,7 +267,7 @@
    "rating": 1000
   },
   {
-   "rank": 22,
+   "rank": 23,
    "username": ".nextar",
    "avatar": "https://cdn.discordapp.com/avatars/1033554553594974279/1b9b764ed4d5e2559e019a59c84e492e.png?size=128",
    "level": 2,
@@ -267,7 +279,7 @@
    "rating": 982
   },
   {
-   "rank": 23,
+   "rank": 24,
    "username": "rnlartix74_ytb_03308",
    "avatar": "https://cdn.discordapp.com/avatars/1456780321029881878/3e8ef8dbde8163e812eb6dcb9d65318f.png?size=128",
    "level": 2,
@@ -279,7 +291,7 @@
    "rating": 996
   },
   {
-   "rank": 24,
+   "rank": 25,
    "username": "nariyah008",
    "avatar": "https://cdn.discordapp.com/avatars/1551201005369298969/8cc3370119228ca9cf29d5f04282a23a.png?size=128",
    "level": 2,
@@ -291,24 +303,12 @@
    "rating": 1000
   },
   {
-   "rank": 25,
+   "rank": 26,
    "username": "aljohnultrakill1234",
    "avatar": "https://cdn.discordapp.com/avatars/1358431217006936084/fcb3465a57d8b9821f0cc32ce913b080.png?size=128",
    "level": 2,
    "xp": 0,
    "ryo": 830,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
-  },
-  {
-   "rank": 26,
-   "username": "piggy_pie17",
-   "avatar": "https://cdn.discordapp.com/avatars/1416578525925867560/bf2d6215a289be9a249d060a29255d5b.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 1060,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -954,6 +954,18 @@
   },
   {
    "rank": 30,
+   "username": "piggy_pie17",
+   "avatar": "https://cdn.discordapp.com/avatars/1416578525925867560/bf2d6215a289be9a249d060a29255d5b.png?size=128",
+   "level": 3,
+   "xp": 80,
+   "ryo": 1460,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 31,
    "username": "baseddr.",
    "avatar": "https://cdn.discordapp.com/avatars/1042982216373903490/267c50a8e9c2eda4a21cda7f287a41e7.png?size=128",
    "level": 1,
@@ -965,7 +977,7 @@
    "rating": 985
   },
   {
-   "rank": 31,
+   "rank": 32,
    "username": "unknown_devil0993",
    "avatar": "https://cdn.discordapp.com/avatars/1120011423112765440/b70cac97953cbcebef982c1702b925ba.png?size=128",
    "level": 1,
@@ -975,18 +987,6 @@
    "wins": 0,
    "losses": 11,
    "rating": 919
-  },
-  {
-   "rank": 32,
-   "username": "piggy_pie17",
-   "avatar": "https://cdn.discordapp.com/avatars/1416578525925867560/bf2d6215a289be9a249d060a29255d5b.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 1060,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 33,
