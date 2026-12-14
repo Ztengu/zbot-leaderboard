@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T07:35:19.067Z",
+ "updatedAt": "2026-12-14T00:18:45.422Z",
  "cards": [
   {
    "id": "ada",
@@ -227,7 +227,7 @@
    "rarity": "exclusive",
    "category": "akatsuki",
    "image": "https://i.imgur.com/UlNulnJ.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 75,
     "defense": 50,
@@ -449,7 +449,7 @@
    "rarity": "exclusive",
    "category": "naruto",
    "image": "https://i.imgur.com/RK3uqBd.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 72,
     "defense": 50,
@@ -1452,7 +1452,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/qWoZmN0.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 65,
     "defense": 40,
@@ -1622,7 +1622,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/8oCKhl9.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 38,
     "defense": 34,
@@ -1753,7 +1753,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/blrBb1Z.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 40,
     "defense": 32,
@@ -1881,7 +1881,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/uJGpdiC.png,",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 42,
     "defense": 34,
@@ -2361,7 +2361,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/ebmB9Ji.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 41,
     "defense": 34,
@@ -2707,7 +2707,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/Mw3HdXF.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 40,
     "defense": 34,
@@ -2798,7 +2798,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/MiMiioB.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 42,
     "defense": 34,
@@ -2928,7 +2928,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/D1F2bxH.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 44,
     "defense": 34,
@@ -2970,7 +2970,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/CcqUMzU.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 40,
     "defense": 32,
@@ -3060,7 +3060,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/RjfivTt.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 40,
     "defense": 32,
@@ -3102,7 +3102,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/7G9ztTG.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 44,
     "defense": 38,
@@ -3186,7 +3186,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/v3s9tT4.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 42,
     "defense": 34,
@@ -3230,7 +3230,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/cwEKvEO.png,",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 40,
     "defense": 38,
@@ -3272,7 +3272,7 @@
    "rarity": "legendary",
    "category": "naruto",
    "image": "https://i.imgur.com/48mVD6x.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 42,
     "defense": 32,
@@ -3314,7 +3314,7 @@
    "rarity": "legendary",
    "category": "villain",
    "image": "https://i.imgur.com/N3ubvTu.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 44,
     "defense": 30,
@@ -3444,7 +3444,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/2pvGNrD.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 26,
     "defense": 20,
@@ -3616,7 +3616,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/samfCRt.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 28,
     "defense": 24,
@@ -4176,7 +4176,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/cxTTblG.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 26,
     "defense": 20,
@@ -4260,7 +4260,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/BEgZHOA.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 27,
     "defense": 21,
@@ -4302,7 +4302,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/TOsWhy7.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 20,
     "defense": 18,
@@ -4391,7 +4391,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/giPDDrX.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 28,
     "defense": 22,
@@ -4525,7 +4525,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/EEytmU3.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 30,
     "defense": 22,
@@ -4656,7 +4656,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/TZTVqIR.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 24,
     "defense": 20,
@@ -4698,7 +4698,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/qbWb0iC.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 26,
     "defense": 20,
@@ -4874,7 +4874,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/MY276IC.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 22,
     "defense": 20,
@@ -4916,7 +4916,7 @@
    "rarity": "epic",
    "category": "akatsuki",
    "image": "https://i.imgur.com/lM0vVP6.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 28,
     "defense": 24,
@@ -4960,7 +4960,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/pVlvf9b.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 24,
     "defense": 18,
@@ -5002,7 +5002,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/D0x3ldl.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 26,
     "defense": 20,
@@ -5088,7 +5088,7 @@
    "rarity": "epic",
    "category": "naruto",
    "image": "https://i.imgur.com/aGvrMR3.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 26,
     "defense": 24,
@@ -5854,7 +5854,7 @@
    "rarity": "rare",
    "category": "naruto",
    "image": "https://i.imgur.com/PfMOs0d.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 20,
     "defense": 22,
@@ -6240,7 +6240,7 @@
    "rarity": "rare",
    "category": "naruto",
    "image": "https://i.imgur.com/FqgR1QN.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 15,
     "defense": 13,
@@ -6329,7 +6329,7 @@
    "rarity": "rare",
    "category": "naruto",
    "image": "https://i.imgur.com/MJgMnPe.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 18,
     "defense": 14,
@@ -6421,7 +6421,7 @@
    "rarity": "rare",
    "category": "naruto",
    "image": "https://i.imgur.com/pJfgcQE.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 18,
     "defense": 14,
@@ -6599,7 +6599,7 @@
    "rarity": "rare",
    "category": "naruto",
    "image": "https://i.imgur.com/L9ouABz.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 18,
     "defense": 16,
@@ -6691,7 +6691,7 @@
    "rarity": "rare",
    "category": "naruto",
    "image": "https://i.imgur.com/xxtEsY4.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 16,
     "defense": 14,
@@ -6775,7 +6775,7 @@
    "rarity": "rare",
    "category": "naruto",
    "image": "https://i.imgur.com/tLJG6hO.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 18,
     "defense": 16,
@@ -6817,7 +6817,7 @@
    "rarity": "rare",
    "category": "naruto",
    "image": "https://i.imgur.com/K6C3TeF.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 15,
     "defense": 14,
@@ -6859,7 +6859,7 @@
    "rarity": "rare",
    "category": "naruto",
    "image": "https://i.imgur.com/9Z7tztw.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 15,
     "defense": 14,
@@ -6901,7 +6901,7 @@
    "rarity": "rare",
    "category": "naruto",
    "image": "https://i.imgur.com/Tl5JwJR.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 18,
     "defense": 15,
@@ -6943,7 +6943,7 @@
    "rarity": "rare",
    "category": "naruto",
    "image": "https://i.imgur.com/QYSZfTq.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 18,
     "defense": 16,
@@ -7197,7 +7197,7 @@
    "rarity": "uncommon",
    "category": "naruto",
    "image": "https://i.imgur.com/yNq2GbU.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 10,
     "defense": 8,
@@ -7323,7 +7323,7 @@
    "rarity": "common",
    "category": "naruto",
    "image": "https://i.imgur.com/AKHA6Ao.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 5,
     "defense": 5,
@@ -7413,7 +7413,7 @@
    "rarity": "common",
    "category": "naruto",
    "image": "https://i.imgur.com/MklOBZf.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 5,
     "defense": 4,
@@ -7505,7 +7505,7 @@
    "rarity": "common",
    "category": "naruto",
    "image": "https://i.imgur.com/QRpYcvI.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 5,
     "defense": 4,
@@ -7779,7 +7779,7 @@
    "rarity": "common",
    "category": "naruto",
    "image": "https://i.imgur.com/BIdXC8Q.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 5,
     "defense": 4,
@@ -7824,7 +7824,7 @@
    "rarity": "common",
    "category": "naruto",
    "image": "https://i.imgur.com/HxdyIjv.png",
-   "emoji": null,
+   "emoji": "🃏",
    "stats": {
     "attack": 4,
     "defense": 4,
