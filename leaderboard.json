@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:17:40.072Z",
+ "updatedAt": "2026-12-14T18:17:40.326Z",
  "total": 181,
  "players": [
   {
@@ -68,7 +68,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/df395bc8c8882c992371b0a08e0b89ad.png?size=128",
    "level": 9,
    "xp": 385,
-   "ryo": 11380,
+   "ryo": 11520,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -176,7 +176,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 2230,
+   "ryo": 2340,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -730,7 +730,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1507382914592149677/df395bc8c8882c992371b0a08e0b89ad.png?size=128",
    "level": 9,
    "xp": 385,
-   "ryo": 11380,
+   "ryo": 11520,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -870,6 +870,18 @@
   },
   {
    "rank": 23,
+   "username": "mr_discovery",
+   "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
+   "level": 3,
+   "xp": 80,
+   "ryo": 2340,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 24,
    "username": "jaredpr724",
    "avatar": "https://cdn.discordapp.com/avatars/664702392951898112/4d6f6ad4603add77848879132e63cea8.png?size=128",
    "level": 5,
@@ -879,18 +891,6 @@
    "wins": 0,
    "losses": 7,
    "rating": 960
-  },
-  {
-   "rank": 24,
-   "username": "mr_discovery",
-   "avatar": "https://cdn.discordapp.com/avatars/682483048717221910/daf444d859aa398f00107f146342c87b.png?size=128",
-   "level": 3,
-   "xp": 80,
-   "ryo": 2230,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 25,
