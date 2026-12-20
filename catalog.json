@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T01:29:18.357Z",
+ "updatedAt": "2026-12-20T00:28:15.166Z",
  "cards": [
   {
    "id": "ada",
@@ -10772,41 +10772,5 @@
    "eventEndAt": null
   }
  ],
- "events": [
-  {
-   "id": "first01",
-   "name": "Firstevent",
-   "description": "First event for everyone, let's go to get more just Zredeem FIRSTEVENT",
-   "image": "https://media.discordapp.net/attachments/1235101083127255040/1391427613041492099/IMG_20250706_213534.jpg",
-   "startAt": "2026-11-20T00:00:00.000Z",
-   "endAt": "2026-12-06T00:00:00.000Z",
-   "requirements": {
-    "missions": 50,
-    "quests": 0,
-    "hunts": 15,
-    "trains": 20,
-    "rep": 3,
-    "pvp": 5
-   },
-   "material": null,
-   "rewards": [
-    {
-     "type": "card",
-     "id": "ada",
-     "quantity": 1,
-     "name": "エイダ, Eida",
-     "image": "https://i.imgur.com/OkWjObi.png",
-     "rarity": "event"
-    },
-    {
-     "type": "item",
-     "id": "rennegan",
-     "quantity": 1,
-     "name": "Rennegan",
-     "image": "https://cdn.discordapp.com/emojis/1532567000407085066.png?size=128",
-     "rarity": "event"
-    }
-   ]
-  }
- ]
+ "events": []
 }
