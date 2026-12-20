@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T23:28:11.804Z",
+ "updatedAt": "2026-12-20T00:28:11.892Z",
  "total": 188,
  "players": [
   {
@@ -200,7 +200,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/e35be5f299fc7719ea7b79f0bc3fd0bc.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 2540,
+   "ryo": 2660,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -236,7 +236,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1545811547803222037/7b8e1a49e5516fb2c3e9e4de10d63ff1.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1650,
+   "ryo": 1710,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -858,6 +858,18 @@
   },
   {
    "rank": 22,
+   "username": "kakashi_hatake___team7",
+   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/e35be5f299fc7719ea7b79f0bc3fd0bc.png?size=128",
+   "level": 3,
+   "xp": 80,
+   "ryo": 2660,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 23,
    "username": "lukadoncic8651",
    "avatar": "https://cdn.discordapp.com/avatars/686692109754957835/692d067c9178f040d161b01dc0053fe2.png?size=128",
    "level": 1,
@@ -867,18 +879,6 @@
    "wins": 0,
    "losses": 8,
    "rating": 960
-  },
-  {
-   "rank": 23,
-   "username": "kakashi_hatake___team7",
-   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/e35be5f299fc7719ea7b79f0bc3fd0bc.png?size=128",
-   "level": 3,
-   "xp": 80,
-   "ryo": 2540,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 24,
@@ -958,7 +958,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1545811547803222037/7b8e1a49e5516fb2c3e9e4de10d63ff1.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 1650,
+   "ryo": 1710,
    "clan": null,
    "wins": 0,
    "losses": 0,
