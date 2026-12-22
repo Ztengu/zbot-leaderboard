@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T01:07:35.189Z",
+ "updatedAt": "2026-12-22T04:07:35.182Z",
  "total": 189,
  "players": [
   {
@@ -8,7 +8,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 137727,
-   "ryo": 11909811,
+   "ryo": 11909851,
    "clan": "The Tank Crew",
    "wins": 169,
    "losses": 0,
@@ -200,7 +200,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/e35be5f299fc7719ea7b79f0bc3fd0bc.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 2700,
+   "ryo": 2710,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -320,7 +320,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1501747893571289140/d097a1cea4001863f1af58f4c0c7f7db.png?size=128",
    "level": 2,
    "xp": 0,
-   "ryo": 760,
+   "ryo": 770,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -610,7 +610,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 137727,
-   "ryo": 11909811,
+   "ryo": 11909851,
    "clan": "The Tank Crew",
    "wins": 169,
    "losses": 0,
@@ -862,7 +862,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/e35be5f299fc7719ea7b79f0bc3fd0bc.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 2700,
+   "ryo": 2710,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -1074,6 +1074,18 @@
   },
   {
    "rank": 40,
+   "username": "yaoi_lovr69",
+   "avatar": "https://cdn.discordapp.com/avatars/1501747893571289140/d097a1cea4001863f1af58f4c0c7f7db.png?size=128",
+   "level": 2,
+   "xp": 0,
+   "ryo": 770,
+   "clan": null,
+   "wins": 0,
+   "losses": 0,
+   "rating": 1000
+  },
+  {
+   "rank": 41,
    "username": "rnlartix74_ytb_03308",
    "avatar": "https://cdn.discordapp.com/avatars/1456780321029881878/3e8ef8dbde8163e812eb6dcb9d65318f.png?size=128",
    "level": 2,
@@ -1083,18 +1095,6 @@
    "wins": 0,
    "losses": 1,
    "rating": 996
-  },
-  {
-   "rank": 41,
-   "username": "yaoi_lovr69",
-   "avatar": "https://cdn.discordapp.com/avatars/1501747893571289140/d097a1cea4001863f1af58f4c0c7f7db.png?size=128",
-   "level": 2,
-   "xp": 0,
-   "ryo": 760,
-   "clan": null,
-   "wins": 0,
-   "losses": 0,
-   "rating": 1000
   },
   {
    "rank": 42,
@@ -1212,7 +1212,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1174296765609029642/4db2d31b3697c7eff6fa12f459ada56b.png?size=128",
    "level": 45,
    "xp": 137727,
-   "ryo": 11909811,
+   "ryo": 11909851,
    "clan": "The Tank Crew",
    "wins": 169,
    "losses": 0,
