@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T17:34:03.753Z",
- "total": 191,
+ "updatedAt": "2026-12-23T20:34:03.990Z",
+ "total": 192,
  "players": [
   {
    "rank": 1,
@@ -200,7 +200,7 @@
    "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/4dc78548f75ade93a298d58b486ad351.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 2780,
+   "ryo": 2800,
    "clan": null,
    "wins": 0,
    "losses": 0,
@@ -834,8 +834,8 @@
   },
   {
    "rank": 20,
-   "username": "ethansmh.",
-   "avatar": "https://cdn.discordapp.com/avatars/1073157170213945424/fa405e9b602160650369b8a9ed464d42.png?size=128",
+   "username": "kakashi_hatake___team7",
+   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/4dc78548f75ade93a298d58b486ad351.png?size=128",
    "level": 3,
    "xp": 80,
    "ryo": 2800,
@@ -846,11 +846,11 @@
   },
   {
    "rank": 21,
-   "username": "kakashi_hatake___team7",
-   "avatar": "https://cdn.discordapp.com/avatars/1382868326430015519/4dc78548f75ade93a298d58b486ad351.png?size=128",
+   "username": "ethansmh.",
+   "avatar": "https://cdn.discordapp.com/avatars/1073157170213945424/fa405e9b602160650369b8a9ed464d42.png?size=128",
    "level": 3,
    "xp": 80,
-   "ryo": 2780,
+   "ryo": 2800,
    "clan": null,
    "wins": 0,
    "losses": 0,
