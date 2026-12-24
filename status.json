@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-24T13:44:05.024Z",
+ "updatedAt": "2026-12-24T13:49:05.024Z",
  "online": true,
  "heartbeatMin": 5,
- "ping": 32,
- "members": 603,
+ "ping": 30,
+ "members": 605,
  "serverName": "The Tank Crew ✇",
  "servers": 14
 }
