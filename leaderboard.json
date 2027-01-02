@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T07:08:14.219Z",
+ "updatedAt": "2027-01-02T07:41:43.476Z",
  "total": 202,
  "players": [
   {
@@ -163,8 +163,8 @@
    "username": "catio7",
    "avatar": "https://cdn.discordapp.com/avatars/1481030783312330855/7daeb33833db9d98a53dfc0f301f4078.png?size=128",
    "level": 5,
-   "xp": 152,
-   "ryo": 11649,
+   "xp": 202,
+   "ryo": 11759,
    "clan": null,
    "wins": 1,
    "losses": 4,
@@ -461,7 +461,7 @@
   {
    "rank": 39,
    "username": "unknown_devil0993",
-   "avatar": "https://cdn.discordapp.com/avatars/1120011423112765440/b70cac97953cbcebef982c1702b925ba.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1120011423112765440/a_46df535e873f6baaa393fad7e7117591.png?size=128",
    "level": 1,
    "xp": 70,
    "ryo": 1081,
@@ -729,8 +729,8 @@
    "username": "catio7",
    "avatar": "https://cdn.discordapp.com/avatars/1481030783312330855/7daeb33833db9d98a53dfc0f301f4078.png?size=128",
    "level": 5,
-   "xp": 152,
-   "ryo": 11649,
+   "xp": 202,
+   "ryo": 11759,
    "clan": null,
    "wins": 1,
    "losses": 4,
@@ -991,7 +991,7 @@
   {
    "rank": 33,
    "username": "unknown_devil0993",
-   "avatar": "https://cdn.discordapp.com/avatars/1120011423112765440/b70cac97953cbcebef982c1702b925ba.png?size=128",
+   "avatar": "https://cdn.discordapp.com/avatars/1120011423112765440/a_46df535e873f6baaa393fad7e7117591.png?size=128",
    "level": 1,
    "xp": 70,
    "ryo": 1081,
@@ -1271,8 +1271,8 @@
    "username": "catio7",
    "avatar": "https://cdn.discordapp.com/avatars/1481030783312330855/7daeb33833db9d98a53dfc0f301f4078.png?size=128",
    "level": 5,
-   "xp": 152,
-   "ryo": 11649,
+   "xp": 202,
+   "ryo": 11759,
    "clan": null,
    "wins": 1,
    "losses": 4,
